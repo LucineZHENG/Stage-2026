@@ -6,6 +6,10 @@ Laboratoire d'accueil : LIFAT, Université de Tours
 Encadrant : Carlos-Emiliano González-Gallardo  
 Période : avril — novembre 2026
 
+## Interface de validation (Hugging Face)
+
+Les fichiers de l'interface de validation utilisée par l'experte sont consultables ici (lecture seule) :
+https://huggingface.co/spaces/lucined/primamonitor-gold100/tree/main
 ---
 
 ## Structure du dépôt
@@ -75,3 +79,5 @@ Source : entrées du catalogue de la Biblioteca Riccardiana non incluses dans le
 ## Données
 
 Tous les fichiers `.json` / `.jsonl` / `.csv` **ne sont pas versionnés dans ce dépôt** et sont gérés localement dans les répertoires `output_EL/`, `output_inception/` et `output_remaining/`.
+
+
