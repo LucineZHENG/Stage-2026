@@ -1,0 +1,112 @@
+{
+  "systems": {
+    "Toujours NIL": {
+      "n": 112,
+      "accuracy": 0.8928571428571429,
+      "link_P": 0.0,
+      "link_R": 0.0,
+      "link_F1": 0.0,
+      "n_pred_Q": 0,
+      "n_gold_Q": 12,
+      "nil_P": 0.8928571428571429,
+      "nil_R": 1.0,
+      "nil_F1": 0.9433962264150945,
+      "gold_Q_right_Q": 0,
+      "gold_Q_wrong_Q": 0,
+      "gold_Q_pred_NIL": 12,
+      "gold_NIL_pred_Q": 0,
+      "link_F1_CI95": [
+        0.0,
+        0.0
+      ]
+    },
+    "BELA top-1 (sans LLM)": {
+      "n": 112,
+      "accuracy": 0.07142857142857142,
+      "link_P": 0.07142857142857142,
+      "link_R": 0.6666666666666666,
+      "link_F1": 0.12903225806451613,
+      "n_pred_Q": 112,
+      "n_gold_Q": 12,
+      "nil_P": 0.0,
+      "nil_R": 0.0,
+      "nil_F1": 0.0,
+      "gold_Q_right_Q": 8,
+      "gold_Q_wrong_Q": 4,
+      "gold_Q_pred_NIL": 0,
+      "gold_NIL_pred_Q": 100,
+      "link_F1_CI95": [
+        0.05084745762711864,
+        0.21374045801526717
+      ]
+    },
+    "Ministral-8B (local)": {
+      "n": 112,
+      "accuracy": 0.25892857142857145,
+      "link_P": 0.0898876404494382,
+      "link_R": 0.6666666666666666,
+      "link_F1": 0.15841584158415842,
+      "n_pred_Q": 89,
+      "n_gold_Q": 12,
+      "nil_P": 0.9130434782608695,
+      "nil_R": 0.21,
+      "nil_F1": 0.34146341463414626,
+      "gold_Q_right_Q": 8,
+      "gold_Q_wrong_Q": 2,
+      "gold_Q_pred_NIL": 2,
+      "gold_NIL_pred_Q": 79,
+      "link_F1_CI95": [
+        0.06315789473684211,
+        0.25742574257425743
+      ]
+    },
+    "gpt-oss-120b (API Together)": {
+      "n": 112,
+      "accuracy": 0.6339285714285714,
+      "link_P": 0.1875,
+      "link_R": 0.75,
+      "link_F1": 0.3,
+      "n_pred_Q": 48,
+      "n_gold_Q": 12,
+      "nil_P": 0.96875,
+      "nil_R": 0.62,
+      "nil_F1": 0.7560975609756097,
+      "gold_Q_right_Q": 9,
+      "gold_Q_wrong_Q": 1,
+      "gold_Q_pred_NIL": 2,
+      "gold_NIL_pred_Q": 38,
+      "link_F1_CI95": [
+        0.13636363636363635,
+        0.4444444444444445
+      ]
+    },
+    "DeepSeek-V4-Pro (API DeepSeek)": {
+      "n": 112,
+      "accuracy": 0.7589285714285714,
+      "link_P": 0.2647058823529412,
+      "link_R": 0.75,
+      "link_F1": 0.39130434782608703,
+      "n_pred_Q": 34,
+      "n_gold_Q": 12,
+      "nil_P": 0.9743589743589743,
+      "nil_R": 0.76,
+      "nil_F1": 0.853932584269663,
+      "gold_Q_right_Q": 9,
+      "gold_Q_wrong_Q": 1,
+      "gold_Q_pred_NIL": 2,
+      "gold_NIL_pred_Q": 24,
+      "link_F1_CI95": [
+        0.19512195121951217,
+        0.5652173913043478
+      ]
+    }
+  },
+  "candidate_recall": {
+    "1": 8,
+    "5": 10,
+    "10": 10,
+    "20": 10,
+    "50": 10
+  },
+  "n_gold_Q": 12
+}

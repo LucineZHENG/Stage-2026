@@ -1,0 +1,113 @@
+doc_id,start_pos,end_pos,surface,gt_id,type,identifier,title,answer,score,stage
+224,4,39,Lectionarium secundum anni circulum,NIL,ouvrage,Q3228774,Lezionario di Luxeuil,"```json { ""wikipedia_page"": ""Lezionario di Luxeuil"", ""wikidata_id"": ""Q3228774"" } ```",17.685081481933594,linked
+225,4,26,Passionarium Sanctorum,NIL,ouvrage,Q1349065,La passione di Cristo,"```json { ""wikipedia_page"": ""La passione di Cristo"", ""wikidata_id"": ""Q1349065"" } ```",18.345149993896484,linked
+233,17,32,de Civitate Dei,Q212318,ouvrage,Q212318,La città di Dio,"```json { ""wikipedia_page"": ""La città di Dio"", ""wikidata_id"": ""Q212318"" } ```",16.25354766845703,linked
+235,20,37,vetus Testamentum,Q19786,ouvrage,Q7923855,Vetus Testamentum,"```json { ""wikipedia_page"": ""Vetus Testamentum"", ""wikidata_id"": ""Q7923855"" } ```",17.406171798706055,linked
+236,21,43,Historia Ecclesiastica,NIL,ouvrage,Q1235854,Storia ecclesiastica,"```json { ""wikipedia_page"": ""Storia ecclesiastica"", ""wikidata_id"": ""Q1235854"" } ```",29.673810958862305,linked
+239,13,30,Novum Testamentum,Q18813,ouvrage,Q18813,Nuovo Testamento,"```json { ""wikipedia_page"": ""Nuovo Testamento"", ""wikidata_id"": ""Q18813"" } ```",31.70063591003418,linked
+247,24,33,Epistolae,NIL,ouvrage,NIL,Epistolae,no,0,nil_stage1
+249,22,48,Commentaria in Apocalypsim,NIL,ouvrage,Q3268145,Commentarius,"```json { ""wikipedia_page"": ""Commentarius"", ""wikidata_id"": ""Q3268145"" } ```",21.88310432434082,linked
+250,14,33,Compendium Moralium,NIL,ouvrage,NIL,Compendium Moralium,no,0,nil_stage1
+251,4,18,Sermones Sacri,NIL,ouvrage,Q3942896,Sermo,"```json { ""wikipedia_page"": ""Sermo"", ""wikidata_id"": ""Q3942896"" } ```",14.306300163269043,linked
+253,27,48,Compendium Theologiae,NIL,ouvrage,Q653871,Summa Theologiae,"```json { ""wikipedia_page"": ""Summa Theologiae"", ""wikidata_id"": ""Q653871"" } ```",22.846006393432617,linked
+257,4,21,Synodus Dioecesan,NIL,ouvrage,Q3508866,sinodo diocesiano,"```json { ""wikipedia_page"": ""sinodo diocesiano"", ""wikidata_id"": ""Q3508866"" } ```",21.93034553527832,linked
+275,14,26,in Matthaeum,NIL,ouvrage,NIL,in Matthaeum,no,0,nil_stage1
+276,14,36,translatio de Tractatu,NIL,ouvrage,Q7553,traduzione,"```json { ""wikipedia_page"": ""traduzione"", ""wikidata_id"": ""Q7553"" } ```",19.743938446044922,linked
+276,49,62,Epithalamicis,NIL,ouvrage,NIL,Epithalamicis,no,0,nil_stage1
+286,31,44,opera quaedam,NIL,ouvrage,NIL,opera quaedam,no,0,nil_stage1
+291,4,14,Psalterium,NIL,ouvrage,Q956165,salterio,"```json { ""wikipedia_page"": ""Psalterium"", ""wikidata_id"": ""Q956165"" } ```",27.937034606933594,linked
+293,4,26,S. Matthaei Evangelium,NIL,ouvrage,Q392302,Vangelo secondo Matteo,"```json { ""wikipedia_page"": ""Vangelo secondo Matteo"", ""wikidata_id"": ""Q392302"" } ```",24.80748748779297,linked
+293,62,79,Evang. S. Johanni,NIL,ouvrage,Q36766,Vangelo secondo Giovanni,"```json { ""wikipedia_page"": ""Vangelo secondo Giovanni"", ""wikidata_id"": ""Q36766"" } ```",30.17044448852539,linked
+297,4,17,Martyrologium,Q14705108,ouvrage,Q431193,Martirologio,"```json { ""wikipedia_page"": ""Martirologio"", ""wikidata_id"": ""Q431193"" } ```",26.722469329833984,linked
+299,4,11,Missale,NIL,ouvrage,Q833590,messale,"```json { ""wikipedia_page"": ""Missale"", ""wikidata_id"": ""Q833590"" } ```",24.83321189880371,linked
+304,4,18,Sermones Sacri,NIL,ouvrage,Q3942896,Sermo,"```json { ""wikipedia_page"": ""Sermo"", ""wikidata_id"": ""Q3942896"" } ```",14.498407363891602,linked
+305,25,35,Epistolae.,NIL,ouvrage,Q215495,epistola,"```json { ""wikipedia_page"": ""Epistolae"", ""wikidata_id"": ""Q215495"" } ```",23.9906063079834,linked
+309,4,39,Psalterium et officia Ecclesiastica,NIL,ouvrage,Q956165,salterio,"```json { ""wikipedia_page"": ""salterio"", ""wikidata_id"": ""Q956165"" } ```",16.33589744567871,linked
+310,4,19,Passionarium SS,NIL,ouvrage,Q1402875,Tempo di Passione,"```json { ""wikipedia_page"": ""Tempo di Passione"", ""wikidata_id"": ""Q1402875"" } ```",13.813119888305664,linked
+312,24,35,opera varia,NIL,ouvrage,Q1344,opera,"```json { ""wikipedia_page"": ""opera"", ""wikidata_id"": ""Q1344"" } ```",19.80963897705078,linked
+318,4,37,De conditionibus ad rite sumendam,NIL,ouvrage,Q3233636,sacramento della Chiesa cattolica,"Based on the input text and the provided list of candidates, the entity mentioned between the [ENT] tags is ""De conditionibus ad rite sumendam Eucharisti"". The most appropriate Wikidata entity from the given list of candidates is ""sacramento della Chiesa cattolica"" with the Wikidata ID ""Q3233636"". Here is the JSON-formatted answer: ```json {""wikipedia_page"":""sacramento della Chiesa cattolica"", ""wikidata_id"":""Q3233636""} ```",14.275127410888672,linked
+321,17,33,chronici epitome,NIL,ouvrage,Q124761,epitome,"```json { ""wikipedia_page"": ""epitome"", ""wikidata_id"": ""Q124761"" } ```",16.92477798461914,linked
+327,4,27,Computus ecclesiasticus,NIL,ouvrage,Q25402507,Computo ecclesiastico,"```json { ""wikipedia_page"": ""Computo ecclesiastico"", ""wikidata_id"": ""Q25402507"" } ```",22.285669326782227,linked
+332,4,29,Conciones quadragesimales,NIL,ouvrage,NIL,Conciones quadragesimales,no,0,nil_stage1
+333,4,62,"Vitae S. Ioannis Gualberti Abbatis, S. Bernardi et aliorum",NIL,ouvrage,Q19721374,Storie della vita di san Giovanni Gualberto,"```json { ""wikipedia_page"": ""Vitae S. Ioannis Gualberti Abbatis, S. Bernardi et aliorum"", ""wikidata_id"": ""Q19721374"" } ```",17.43882942199707,linked
+334,25,40,vita S. Nicolai,NIL,ouvrage,Q44269,san Nicola di Bari,"```json { ""wikipedia_page"": ""san Nicola di Bari"", ""wikidata_id"": ""Q44269"" } ```",13.88216495513916,linked
+335,4,32,Sentenze et notabili de’ SS.,NIL,ouvrage,Q43115,santo,"```json { ""wikipedia_page"": ""santo"", ""wikidata_id"": ""Q43115"" } ```",18.394691467285156,linked
+338,22,39,chronicon et alia,NIL,ouvrage,Q2966770,Chronicon centulense,"```json { ""wikipedia_page"": ""Chronicon centulense"", ""wikidata_id"": ""Q2966770"" } ```",21.983379364013672,linked
+342,26,73,Defensio Apostolicae potestatis contra Lutherum,NIL,ouvrage,Q345610,,"```json { ""wikipedia_page"": ""Defensio Apostolicae potestatis contra Lutherum"", ""wikidata_id"": ""Q345610"" } ```",20.92856788635254,linked
+343,4,42,Tractatus varii de diversis virtutibus,NIL,ouvrage,Q2155092,De virtutibus et vitiis,"```json { ""wikipedia_page"": ""De virtutibus et vitiis"", ""wikidata_id"": ""Q2155092"" } ```",16.926284790039062,linked
+350,22,56,de virtute activa et contemplativa,NIL,ouvrage,Q87195456,De virtute et vitio,"```json { ""wikipedia_page"": ""De virtute et vitio"", ""wikidata_id"": ""Q87195456"" } ```",14.828706741333008,linked
+350,67,81,Aesopi fabulae,NIL,ouvrage,Q865902,Favole di Esopo,"```json { ""wikipedia_page"": ""Favole di Esopo"", ""wikidata_id"": ""Q865902"" } ```",21.7634220123291,linked
+351,21,62,oratio ad juvenes de huma nioribus studii,NIL,ouvrage,Q18342738,oratoria,"```json { ""wikipedia_page"": ""oratoria"", ""wikidata_id"": ""Q18342738"" } ```",12.597081184387207,linked
+351,83,114,de quatuor Sectis philosophorum,NIL,ouvrage,Q192374,Marsilio Ficino,"```json { ""wikipedia_page"": ""Marsilio Ficino"", ""wikidata_id"": ""Q192374"" } ```",18.817752838134766,linked
+356,4,34,Ceremoniale Basilicae S. Petri,NIL,ouvrage,Q17624406,cattedrale di San Paolo,"```json { ""wikipedia_page"": ""Cattedrale di San Paolo"", ""wikidata_id"": ""Q17624406"" } ```",16.534757614135742,linked
+359,34,40,Brevia,NIL,ouvrage,Q19894488,Breviario romano,"```json { ""wikipedia_page"": ""Breviario romano"", ""wikidata_id"": ""Q19894488"" } ```",16.712587356567383,linked
+367,4,70,Etymologicum nominum hebraicorum quae in. SS. Scripturis occurrunt,NIL,ouvrage,Q175630,Etymologicum Magnum,"```json { ""wikipedia_page"": ""Etymologicum Magnum"", ""wikidata_id"": ""Q175630"" } ```",18.464380264282227,linked
+368,4,38,Collationes et Sermones Sacri vari,NIL,ouvrage,Q1108918,Collationes in Hexaemeron,"```json { ""wikipedia_page"": ""Collationes in Hexaemeron"", ""wikidata_id"": ""Q1108918"" } ```",17.20648193359375,linked
+369,24,31,Dialogi,NIL,ouvrage,Q111994155,Dialoghi,"```json { ""wikipedia_page"": ""Dialoghi"", ""wikidata_id"": ""Q111994155"" } ```",28.10539436340332,linked
+372,4,44,Breviarium Monasticum ord Vallisumbrosae,NIL,ouvrage,Q19819518,Breviario di San Michele della Chiusa,"```json { ""wikipedia_page"": ""Breviario di San Michele della Chiusa"", ""wikidata_id"": ""Q19819518"" } ```",15.33223819732666,linked
+379,10,24,dererum natura,NIL,ouvrage,Q861986,De rerum natura,"```json { ""wikipedia_page"": ""De rerum natura"", ""wikidata_id"": ""Q861986"" } ```",6.497194766998291,linked
+379,29,39,Psalterium,NIL,ouvrage,Q956165,salterio,"Based on the input text and the provided list of candidates, the entity mentioned between the [ENT] tags is ""Psalterium"". The most appropriate Wikidata entity from the list of candidates is: ```json {""wikipedia_page"": ""salterio"", ""wikidata_id"": ""Q956165""} ```",20.46910285949707,linked
+382,14,22,Dialogus,NIL,ouvrage,Q12714227,Dialogus de musica,"```json { ""wikipedia_page"": ""Dialogus"", ""wikidata_id"": ""Q12714227"" } ```",20.076507568359375,linked
+383,24,48,Oraculum de novo Saeculo,NIL,ouvrage,Q12772608,,"```json { ""wikipedia_page"": ""Oraculum de novo Saeculo"", ""wikidata_id"": ""Q12772608"" } ```",15.028453826904297,linked
+394,4,33,Constitutiones Ecclesiasticae,NIL,ouvrage,Q620033,Costituzioni apostoliche,"```json { ""wikipedia_page"": ""Costituzioni apostoliche"", ""wikidata_id"": ""Q620033"" } ```",21.664731979370117,linked
+401,15,43,Praelectiones Ecclesiasticae,NIL,ouvrage,NIL,Praelectiones Ecclesiasticae,no,0,nil_stage1
+406,34,42,Sermones,NIL,ouvrage,NIL,Sermones,no,0,nil_stage1
+413,23,112,"varios Tractatus continens, Theologico-Morales, et fragmenta quaedam poetica, et excerpta",NIL,ouvrage,Q2217259,manoscritto miscellaneo,"```json { ""wikipedia_page"": ""manoscritto miscellaneo"", ""wikidata_id"": ""Q2217259"" } ```",10.832234382629395,linked
+417,25,41,Dialogi de Anima,NIL,ouvrage,Q42188867,Dialoghi,"```json { ""wikipedia_page"": ""Dialogi"", ""wikidata_id"": ""Q42188867"" } ```",19.517438888549805,linked
+426,4,37,"Evangelia, et Epistolae D. Paulli",NIL,ouvrage,NIL,"Evangelia, et Epistolae D. Paulli",no,0,nil_stage1
+430,12,28,de bene moriendo,NIL,ouvrage,Q3704091,De bono mortis,"```json { ""wikipedia_page"": ""De bono mortis"", ""wikidata_id"": ""Q3704091"" } ```",12.774313926696777,linked
+431,14,44,Quaestiones super confessionem,NIL,ouvrage,Q2121946,,"```json { ""wikipedia_page"": ""Quaestiones super confessionem"", ""wikidata_id"": ""Q2121946"" } ```",26.83503532409668,linked
+432,4,27,Officium B. M. Virginis,NIL,ouvrage,NIL,Officium B. M. Virginis,no,0,nil_stage1
+434,4,13,Evangelia,NIL,ouvrage,Q34274,Vangelo,"```json { ""wikipedia_page"": ""Vangelo"", ""wikidata_id"": ""Q34274"" } ```",24.750877380371094,linked
+434,24,35,Collationes,NIL,ouvrage,Q2982736,collazione,"```json { ""wikipedia_page"": ""collazione"", ""wikidata_id"": ""Q2982736"" } ```",21.02958869934082,linked
+442,30,58,de Iustificatione Peccatoris,NIL,ouvrage,NIL,de Iustificatione Peccatoris,no,0,nil_stage1
+446,32,37,Summa,NIL,ouvrage,Q653871,Summa Theologiae,"```json { ""wikipedia_page"": ""Summa Theologiae"", ""wikidata_id"": ""Q653871"" } ```",20.25395965576172,linked
+448,26,34,Excerpta,NIL,ouvrage,Q1385610,escerto,"```json { ""wikipedia_page"": ""Excerpta"", ""wikidata_id"": ""Q1385610"" } ```",22.724729537963867,linked
+451,4,36,Homiliae super Joh. Evangelistam,NIL,ouvrage,Q111994009,Homiliae in Hiezechihelem profetam,"```json { ""wikipedia_page"": ""Homiliae in Hiezechihelem profetam"", ""wikidata_id"": ""Q111994009"" } ```",18.75198745727539,linked
+456,4,41,"Officium B. M. Virginis, et Mortuorum",NIL,ouvrage,Q174361,Libro dei morti,"```json { ""wikipedia_page"": ""Libro dei morti"", ""wikidata_id"": ""Q174361"" } ```",9.724757194519043,linked
+457,4,27,Officium B. M. Virginia,NIL,ouvrage,NIL,Officium B. M. Virginia,no,0,nil_stage1
+459,4,22,Breviarium Romanum,Q19894488,ouvrage,Q19894488,Breviario romano,"```json { ""wikipedia_page"": ""Breviario romano"", ""wikidata_id"": ""Q19894488"" } ```",34.76327896118164,linked
+468,4,27,Officium B. M. Virginis,NIL,ouvrage,NIL,Officium B. M. Virginis,no,0,nil_stage1
+469,4,27,Officium B. M. Virginis,NIL,ouvrage,NIL,Officium B. M. Virginis,no,0,nil_stage1
+470,20,28,Dialogus,NIL,ouvrage,Q131395,dialogo,"```json { ""wikipedia_page"": ""Dialogo"", ""wikidata_id"": ""Q131395"" } ```",21.518333435058594,linked
+471,4,27,Caeremoniale liturgicum,NIL,ouvrage,Q911124,Caeremoniale Episcoporum,"```json { ""wikipedia_page"": ""Caeremoniale Episcoporum"", ""wikidata_id"": ""Q911124"" } ```",21.600364685058594,linked
+481,4,39,"Orationes quaedam, et preces sacrae",NIL,ouvrage,Q3896681,Partitiones oratoriae,"```json { ""wikipedia_page"": ""Partitiones oratoriae"", ""wikidata_id"": ""Q3896681"" } ```",22.68305778503418,linked
+494,24,30,Aeneis,Q60220,ouvrage,Q60220,Eneide,"```json { ""wikipedia_page"": ""Eneide"", ""wikidata_id"": ""Q60220"" } ```",20.372310638427734,linked
+497,24,33,Orationes,NIL,ouvrage,Q3896681,Partitiones oratoriae,"```json { ""wikipedia_page"": ""Partitiones oratoriae"", ""wikidata_id"": ""Q3896681"" } ```",30.795961380004883,linked
+503,14,37,Epistolae ad familiares,NIL,ouvrage,Q428132,Epistulae ad familiares,"```json { ""wikipedia_page"": ""Epistulae ad familiares"", ""wikidata_id"": ""Q428132"" } ```",38.141239166259766,linked
+504,15,25,de Finibus,Q1180629,ouvrage,Q1180629,De finibus bonorum et malorum,"```json { ""wikipedia_page"": ""De finibus bonorum et malorum"", ""wikidata_id"": ""Q1180629"" } ```",20.194229125976562,linked
+504,27,38,de Amicitia,Q675210,ouvrage,Q675210,Laelius de amicitia,"```json { ""wikipedia_page"": ""Laelius de amicitia"", ""wikidata_id"": ""Q675210"" } ```",26.099773406982422,linked
+504,40,52,de Senecture,NIL,ouvrage,Q1051232,Cato Maior de senectute,"```json { ""wikipedia_page"": ""De senectute"", ""wikidata_id"": ""Q1051232"" } ```",18.779308319091797,linked
+509,14,35,Questiones Tusculanae,NIL,ouvrage,Q1233156,Tusculanae disputationes,"```json { ""wikipedia_page"": ""Tusculanae disputationes"", ""wikidata_id"": ""Q1233156"" } ```",32.41892623901367,linked
+509,49,65,Philppica octava,NIL,ouvrage,Q749054,Filippiche,"```json { ""wikipedia_page"": ""Filippiche"", ""wikidata_id"": ""Q749054"" } ```",24.174091339111328,linked
+510,14,36,Quaestiones Tusculanae,NIL,ouvrage,Q1233156,Tusculanae disputationes,"```json { ""wikipedia_page"": ""Tusculanae disputationes"", ""wikidata_id"": ""Q1233156"" } ```",33.00111770629883,linked
+516,14,26,de Senectute,NIL,ouvrage,Q3594159,Opere di Cicerone,"```json { ""wikipedia_page"": ""Opere di Cicerone"", ""wikidata_id"": ""Q3594159"" } ```",22.502729415893555,linked
+519,14,27,De Inventione,Q324590,ouvrage,Q324590,De inventione,"```json { ""wikipedia_page"": ""De inventione"", ""wikidata_id"": ""Q324590"" } ```",32.95659637451172,linked
+1036,11,29,la Divina commedia,NIL,ouvrage,Q1067,Dante Alighieri,"```json { ""wikipedia_page"": ""Dante Alighieri"", ""wikidata_id"": ""Q1067"" } ```",21.130908966064453,linked
+1061,15,25,Decamerone,NIL,ouvrage,Q16438,Decameron,"```json { ""wikipedia_page"": ""Decameron"", ""wikidata_id"": ""Q16438"" } ```",22.19846534729004,linked
+1071,16,23,Ninfale,Q3877086,ouvrage,NIL,Ninfale,no,0,nil_stage1
+1174,20,35,Consilia Medica,NIL,ouvrage,Q1180144,De medicina,"```json { ""wikipedia_page"": ""De medicina"", ""wikidata_id"": ""Q1180144"" } ```",24.19687843322754,linked
+1183,31,44,Studj diversi,NIL,ouvrage,NIL,Studj diversi,no,0,nil_stage1
+1231,22,34,Orthographia,NIL,ouvrage,Q43091,ortografia,"Based on the input text and the provided list of candidates, the entity mentioned between the [ENT] tags is ""Orthographia"". The most appropriate Wikidata entity from the list of candidates is: ```json {""wikipedia_page"": ""ortografia"", ""wikidata_id"": ""Q43091""} ```",21.88075065612793,linked
+1232,15,47,Eclogae ad Donatum Apenninigenam,NIL,ouvrage,Q921273,Egloghe,"```json { ""wikipedia_page"": ""Egloghe"", ""wikidata_id"": ""Q921273"" } ```",13.8828125,linked
+1240,59,68,Epistolae,NIL,ouvrage,Q215495,epistola,"```json { ""wikipedia_page"": ""Epistolae"", ""wikidata_id"": ""Q215495"" } ```",22.177955627441406,linked
+1251,5,33,Epistole e Vangeli volgarizz,NIL,ouvrage,Q30898323,Lettere copernicane,"```json { ""wikipedia_page"": ""Lettere copernicane"", ""wikidata_id"": ""Q30898323"" } ```",14.535468101501465,linked
+1270,5,32,Trattati morali e rettorici,NIL,ouvrage,Q384515,trattato,"```json { ""wikipedia_page"": ""trattato"", ""wikidata_id"": ""Q384515"" } ```",16.761709213256836,linked
+1270,57,63,Eneide,Q60220,ouvrage,Q60220,Eneide,"```json { ""wikipedia_page"": ""Eneide"", ""wikidata_id"": ""Q60220"" } ```",28.04962730407715,linked
+1296,5,28,Vita di S. Gio. Batista,NIL,ouvrage,Q11954907,Vita Christi,"```json { ""wikipedia_page"": ""Vita di San Giovanni Battista"", ""wikidata_id"": ""Q11954907"" } ```",20.31106185913086,linked
+1298,46,69,Esposizione dei Vangeli,NIL,ouvrage,NIL,Esposizione dei Vangeli,no,0,nil_stage1
+1349,5,25,Apocalisse di S. Gio,NIL,ouvrage,Q42040,Apocalisse di Giovanni,"```json { ""wikipedia_page"": ""Apocalisse di Giovanni"", ""wikidata_id"": ""Q42040"" } ```",17.372417449951172,linked
+1349,50,76,del governo della famiglia,NIL,ouvrage,NIL,del governo della famiglia,no,0,nil_stage1
+1350,5,25,Gradi di S. Girolamo,NIL,ouvrage,Q11610699,San Girolamo dei Croati,"```json { ""wikipedia_page"": ""San Girolamo dei Croati"", ""wikidata_id"": ""Q11610699"" } ```",15.769067764282227,linked
+1360,17,31,Morali parte 3,NIL,ouvrage,Q360184,Cristóbal de Morales,"```json { ""wikipedia_page"": ""Cristóbal de Morales"", ""wikidata_id"": ""Q360184"" } ```",21.783193588256836,linked
+1421,17,38,Dialoghi Volgarizzati,NIL,ouvrage,Q42188867,Dialoghi,"```json { ""wikipedia_page"": ""Dialoghi"", ""wikidata_id"": ""Q42188867"" } ```",19.23299789428711,linked
+1439,14,34,Specchio de’ Peccati,Q136932245,ouvrage,NIL,Specchio de’ Peccati,no,0,nil_stage1
+1444,17,40,Regola Latina e Volgare,NIL,ouvrage,Q644892,Regola di sant'Agostino,"```json { ""wikipedia_page"": ""Regola di sant'Agostino"", ""wikidata_id"": ""Q644892"" } ```",15.030781745910645,linked
+1512,5,22,Meditazioni sacre,NIL,ouvrage,Q5110342,meditazione cristiana,"```json { ""wikipedia_page"": ""meditazione cristiana"", ""wikidata_id"": ""Q5110342"" } ```",15.943995475769043,linked
+1554,18,28,prima Deca,NIL,ouvrage,Q1249682,editio princeps,"```json { ""wikipedia_page"": ""editio princeps"", ""wikidata_id"": ""Q1249682"" } ```",16.098495483398438,linked
+1592,20,33,Geta e Birria,NIL,ouvrage,NIL,Geta e Birria,no,0,nil_stage1
+1592,5,15,Astrologia,NIL,ouvrage,Q34362,astrologia,"```json { ""wikipedia_page"": ""astrologia"", ""wikidata_id"": ""Q34362"" } ```",21.115991592407227,linked
+1618,5,25,"Boezio, volgarizzato",NIL,ouvrage,NIL,"Boezio, volgarizzato",no,0,nil_stage1
+1630,18,37,Morali volgarizzati,NIL,ouvrage,NIL,Morali volgarizzati,no,0,nil_stage1
+1675,5,27,Miracoli della Madonna,NIL,ouvrage,Q3842685,Madonna della Scala,"```json { ""wikipedia_page"": ""Madonna della Scala"", ""wikidata_id"": ""Q3842685"" } ```",19.82101058959961,linked
+1507,23,51,Trattato de’ peccati mortali,NIL,ouvrage,NIL,Trattato de’ peccati mortali,no,0,nil_stage1

@@ -1,0 +1,113 @@
+doc_id,start_pos,end_pos,surface,type,identifier,identifier_orig
+224,4,39,Lectionarium secundum anni circulum,ouvrage,NIL,NIL
+225,4,26,Passionarium Sanctorum,ouvrage,NIL,NIL
+233,17,32,de Civitate Dei,ouvrage,Q212318,Q212318
+235,20,37,vetus Testamentum,ouvrage,Q19786,Q19786
+236,21,43,Historia Ecclesiastica,ouvrage,NIL,NIL
+239,13,30,Novum Testamentum,ouvrage,Q18813,Q18813
+247,24,33,Epistolae,ouvrage,NIL,NIL
+249,22,48,Commentaria in Apocalypsim,ouvrage,NIL,NIL
+250,14,33,Compendium Moralium,ouvrage,NIL,NIL
+251,4,18,Sermones Sacri,ouvrage,NIL,NIL
+253,27,48,Compendium Theologiae,ouvrage,NIL,NIL
+257,4,21,Synodus Dioecesan,ouvrage,NIL,NIL
+275,14,26,in Matthaeum,ouvrage,NIL,NIL
+276,14,36,translatio de Tractatu,ouvrage,NIL,NIL
+276,49,62,Epithalamicis,ouvrage,NIL,NIL
+286,31,44,opera quaedam,ouvrage,NIL,NIL
+291,4,14,Psalterium,ouvrage,NIL,NIL
+293,4,26,S. Matthaei Evangelium,ouvrage,NIL,NIL
+293,62,79,Evang. S. Johanni,ouvrage,NIL,NIL
+297,4,17,Martyrologium,ouvrage,Q14705108,Q14705108
+299,4,11,Missale,ouvrage,NIL,NIL
+304,4,18,Sermones Sacri,ouvrage,NIL,NIL
+305,25,35,Epistolae.,ouvrage,NIL,NIL
+309,4,39,Psalterium et officia Ecclesiastica,ouvrage,NIL,NIL
+310,4,19,Passionarium SS,ouvrage,NIL,NIL
+312,24,35,opera varia,ouvrage,NIL,NIL
+318,4,37,De conditionibus ad rite sumendam,ouvrage,NIL,NIL
+321,17,33,chronici epitome,ouvrage,NIL,NIL
+327,4,27,Computus ecclesiasticus,ouvrage,NIL,NIL
+332,4,29,Conciones quadragesimales,ouvrage,NIL,NIL
+333,4,62,"Vitae S. Ioannis Gualberti Abbatis, S. Bernardi et aliorum",ouvrage,NIL,NIL
+334,25,40,vita S. Nicolai,ouvrage,NIL,NIL
+335,4,32,Sentenze et notabili de’ SS.,ouvrage,NIL,NIL
+338,22,39,chronicon et alia,ouvrage,NIL,NIL
+342,26,73,Defensio Apostolicae potestatis contra Lutherum,ouvrage,NIL,NIL
+343,4,42,Tractatus varii de diversis virtutibus,ouvrage,NIL,NIL
+350,22,56,de virtute activa et contemplativa,ouvrage,NIL,NIL
+350,67,81,Aesopi fabulae,ouvrage,NIL,VIAF64013451
+351,21,62,oratio ad juvenes de huma nioribus studii,ouvrage,NIL,NIL
+351,83,114,de quatuor Sectis philosophorum,ouvrage,NIL,NIL
+356,4,34,Ceremoniale Basilicae S. Petri,ouvrage,NIL,NIL
+359,34,40,Brevia,ouvrage,NIL,NIL
+367,4,70,Etymologicum nominum hebraicorum quae in. SS. Scripturis occurrunt,ouvrage,NIL,NIL
+368,4,38,Collationes et Sermones Sacri vari,ouvrage,NIL,NIL
+369,24,31,Dialogi,ouvrage,NIL,NIL
+372,4,44,Breviarium Monasticum ord Vallisumbrosae,ouvrage,NIL,NIL
+379,10,24,dererum natura,ouvrage,NIL,NIL
+379,29,39,Psalterium,ouvrage,NIL,NIL
+382,14,22,Dialogus,ouvrage,NIL,NIL
+383,24,48,Oraculum de novo Saeculo,ouvrage,NIL,NIL
+394,4,33,Constitutiones Ecclesiasticae,ouvrage,NIL,NIL
+401,15,43,Praelectiones Ecclesiasticae,ouvrage,NIL,NIL
+406,34,42,Sermones,ouvrage,NIL,NIL
+413,23,112,"varios Tractatus continens, Theologico-Morales, et fragmenta quaedam poetica, et excerpta",ouvrage,NIL,NIL
+417,25,41,Dialogi de Anima,ouvrage,NIL,NIL
+426,4,37,"Evangelia, et Epistolae D. Paulli",ouvrage,NIL,NIL
+430,12,28,de bene moriendo,ouvrage,NIL,NIL
+431,14,44,Quaestiones super confessionem,ouvrage,NIL,NIL
+432,4,27,Officium B. M. Virginis,ouvrage,NIL,NIL
+434,4,13,Evangelia,ouvrage,NIL,NIL
+434,24,35,Collationes,ouvrage,NIL,NIL
+442,30,58,de Iustificatione Peccatoris,ouvrage,NIL,NIL
+446,32,37,Summa,ouvrage,NIL,NIL
+448,26,34,Excerpta,ouvrage,NIL,NIL
+451,4,36,Homiliae super Joh. Evangelistam,ouvrage,NIL,NIL
+456,4,41,"Officium B. M. Virginis, et Mortuorum",ouvrage,NIL,NIL
+457,4,27,Officium B. M. Virginia,ouvrage,NIL,NIL
+459,4,22,Breviarium Romanum,ouvrage,Q19894488,Q19894488
+468,4,27,Officium B. M. Virginis,ouvrage,NIL,NIL
+469,4,27,Officium B. M. Virginis,ouvrage,NIL,NIL
+470,20,28,Dialogus,ouvrage,NIL,NIL
+471,4,27,Caeremoniale liturgicum,ouvrage,NIL,NIL
+481,4,39,"Orationes quaedam, et preces sacrae",ouvrage,NIL,NIL
+494,24,30,Aeneis,ouvrage,Q60220,Q60220
+497,24,33,Orationes,ouvrage,NIL,NIL
+503,14,37,Epistolae ad familiares,ouvrage,NIL,NIL
+504,15,25,de Finibus,ouvrage,Q1180629,Q1180629
+504,27,38,de Amicitia,ouvrage,Q675210,Q675210
+504,40,52,de Senecture,ouvrage,NIL,NIL
+509,14,35,Questiones Tusculanae,ouvrage,NIL,NIL
+509,49,65,Philppica octava,ouvrage,NIL,NIL
+510,14,36,Quaestiones Tusculanae,ouvrage,NIL,NIL
+516,14,26,de Senectute,ouvrage,NIL,NIL
+519,14,27,De Inventione,ouvrage,Q324590,Q324590
+1036,11,29,la Divina commedia,ouvrage,NIL,NIL
+1061,15,25,Decamerone,ouvrage,NIL,NIL
+1071,16,23,Ninfale,ouvrage,Q3877086,Q3877086
+1174,20,35,Consilia Medica,ouvrage,NIL,NIL
+1183,31,44,Studj diversi,ouvrage,NIL,NIL
+1231,22,34,Orthographia,ouvrage,NIL,NIL
+1232,15,47,Eclogae ad Donatum Apenninigenam,ouvrage,NIL,NIL
+1240,59,68,Epistolae,ouvrage,NIL,NIL
+1251,5,33,Epistole e Vangeli volgarizz,ouvrage,NIL,NIL
+1270,5,32,Trattati morali e rettorici,ouvrage,NIL,NIL
+1270,57,63,Eneide,ouvrage,Q60220,Q60220
+1296,5,28,Vita di S. Gio. Batista,ouvrage,NIL,NIL
+1298,46,69,Esposizione dei Vangeli,ouvrage,NIL,NIL
+1349,5,25,Apocalisse di S. Gio,ouvrage,NIL,NIL
+1349,50,76,del governo della famiglia,ouvrage,NIL,NIL
+1350,5,25,Gradi di S. Girolamo,ouvrage,NIL,NIL
+1360,17,31,Morali parte 3,ouvrage,NIL,NIL
+1421,17,38,Dialoghi Volgarizzati,ouvrage,NIL,NIL
+1439,14,34,Specchio de’ Peccati,ouvrage,Q136932245,Q136932245
+1444,17,40,Regola Latina e Volgare,ouvrage,NIL,NIL
+1512,5,22,Meditazioni sacre,ouvrage,NIL,NIL
+1554,18,28,prima Deca,ouvrage,NIL,NIL
+1592,20,33,Geta e Birria,ouvrage,NIL,NIL
+1592,5,15,Astrologia,ouvrage,NIL,NIL
+1618,5,25,"Boezio, volgarizzato",ouvrage,NIL,NIL
+1630,18,37,Morali volgarizzati,ouvrage,NIL,NIL
+1675,5,27,Miracoli della Madonna,ouvrage,NIL,NIL
+1507,23,51,Trattato de’ peccati mortali,ouvrage,NIL,NIL

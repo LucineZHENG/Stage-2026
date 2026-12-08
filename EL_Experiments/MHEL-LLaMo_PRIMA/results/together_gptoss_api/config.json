@@ -1,0 +1,15 @@
+{
+  "json_f": "/content/el_minimal/results/candidates/candidates_test_top50_it.json",
+  "dataset_path": "/content/el_minimal/data/PRIMA_OUVRAGE",
+  "output_dir": "/content/el_minimal/results/together_gptoss_api",
+  "backend": "api",
+  "model_id": "openai/gpt-oss-120b",
+  "base_url": "https://api.together.xyz/v1",
+  "hf_token": "***",
+  "load_4bit": 0,
+  "api_key_env": "TOGETHER_API_KEY",
+  "extra_body": "{\"reasoning_effort\": \"low\"}",
+  "extra_tokens": 2048,
+  "threshold": 0,
+  "n_candidates": 20
+}

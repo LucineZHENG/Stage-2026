@@ -1,0 +1,15 @@
+{
+  "json_f": "/content/el_minimal/results/candidates/candidates_test_top50_it.json",
+  "dataset_path": "/content/el_minimal/data/PRIMA_OUVRAGE",
+  "output_dir": "/content/el_minimal/results/ministral8b_local",
+  "backend": "hf",
+  "model_id": "mistralai/Ministral-8B-Instruct-2410",
+  "base_url": "",
+  "hf_token": "***",
+  "load_4bit": 1,
+  "api_key_env": "LLM_API_KEY",
+  "extra_body": "",
+  "extra_tokens": 0,
+  "threshold": 0,
+  "n_candidates": 20
+}

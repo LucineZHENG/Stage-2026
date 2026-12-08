@@ -1,0 +1,142 @@
+model,doc_id,start_pos,surface,gold,pred,pred_label,category
+Ministral-8B (local),224,4,Lectionarium secundum anni circulum,NIL,Q3228774,Lezionario di Luxeuil — manoscritto miniato realizzato intorno all'anno 700,W
+Ministral-8B (local),225,4,Passionarium Sanctorum,NIL,Q1349065,La passione di Cristo — ,G
+Ministral-8B (local),236,21,Historia Ecclesiastica,NIL,Q1235854,Storia ecclesiastica — opera di Eusebio di Cesarea,W
+Ministral-8B (local),249,22,Commentaria in Apocalypsim,NIL,Q3268145,Commentarius — ,G
+Ministral-8B (local),251,4,Sermones Sacri,NIL,Q3942896,Sermo — lingua ausiliaria,T
+Ministral-8B (local),253,27,Compendium Theologiae,NIL,Q653871,Summa Theologiae — opera di Tommaso d'Aquino,W
+Ministral-8B (local),257,4,Synodus Dioecesan,NIL,Q3508866,sinodo diocesiano — ,G
+Ministral-8B (local),276,14,translatio de Tractatu,NIL,Q7553,traduzione — interpretazione del significato di un testo e la successiva produzione di un nuovo testo in un'altra lingua,G
+Ministral-8B (local),291,4,Psalterium,NIL,Q956165,salterio — ,G
+Ministral-8B (local),293,4,S. Matthaei Evangelium,NIL,Q392302,"Vangelo secondo Matteo — 1 dei 4 vangeli canonici, parte del Nuovo Testamento della Bibbia",P
+Ministral-8B (local),293,62,Evang. S. Johanni,NIL,Q36766,"Vangelo secondo Giovanni — 1 dei 4 vangeli canonici, parte del Nuovo Testamento della Bibbia",P
+Ministral-8B (local),299,4,Missale,NIL,Q833590,messale — libro liturgico,G
+Ministral-8B (local),304,4,Sermones Sacri,NIL,Q3942896,Sermo — lingua ausiliaria,T
+Ministral-8B (local),305,25,Epistolae.,NIL,Q215495,"epistola — lettera elegante e formale, praticata come genere letterario",G
+Ministral-8B (local),309,4,Psalterium et officia Ecclesiastica,NIL,Q956165,salterio — ,G
+Ministral-8B (local),310,4,Passionarium SS,NIL,Q1402875,Tempo di Passione — ultime due settimane di Quaresima,G
+Ministral-8B (local),312,24,opera varia,NIL,Q1344,"opera — genere teatrale e musicale in cui l'azione scenica è abbinata alla musica, al balletto e al canto",T
+Ministral-8B (local),318,4,De conditionibus ad rite sumendam,NIL,Q3233636,"sacramento della Chiesa cattolica — sette rituali visibili, che i cattolici vedono come segni della presenza di Dio, consistenti in: iniziazione (battesimo, cresima, eucaristia), guarigione (riconciliazione, unzione degli infermi) e servizio (ordine sacro, matrimonio)",G
+Ministral-8B (local),321,17,chronici epitome,NIL,Q124761,epitome — versione abbreviata di un'opera letteraria,G
+Ministral-8B (local),327,4,Computus ecclesiasticus,NIL,Q25402507,Computo ecclesiastico — ,G
+Ministral-8B (local),333,4,"Vitae S. Ioannis Gualberti Abbatis, S. Bernardi et aliorum",NIL,Q19721374,Storie della vita di san Giovanni Gualberto — dipinto di Giovanni del Biondo,T
+Ministral-8B (local),334,25,vita S. Nicolai,NIL,Q44269,"san Nicola di Bari — santo della Chiesa cattolica, della Chiesa ortodossa e di diverse altre confessioni cristiane, figura di origine di Babbo Natale",T
+Ministral-8B (local),335,4,Sentenze et notabili de’ SS.,NIL,Q43115,santo — persona distinta per la sua elevatezza spirituale e proposta ai credenti come modello di vita,G
+Ministral-8B (local),338,22,chronicon et alia,NIL,Q2966770,Chronicon centulense — Cronaca medievale,W
+Ministral-8B (local),342,26,Defensio Apostolicae potestatis contra Lutherum,NIL,Q345610, — ,T
+Ministral-8B (local),343,4,Tractatus varii de diversis virtutibus,NIL,Q2155092,De virtutibus et vitiis — opera attribuita ad Aristotele,W
+Ministral-8B (local),350,22,de virtute activa et contemplativa,NIL,Q87195456,De virtute et vitio — opera di Plutarco,W
+Ministral-8B (local),350,67,Aesopi fabulae,VIAF64013451,Q865902,Favole di Esopo — raccolta di favole attribuite a Esopo,P
+Ministral-8B (local),351,21,oratio ad juvenes de huma nioribus studii,NIL,Q18342738,oratoria — arte del parlare in pubblico,G
+Ministral-8B (local),351,83,de quatuor Sectis philosophorum,NIL,Q192374,"Marsilio Ficino — filosofo, umanista e astrologo italiano",T
+Ministral-8B (local),356,4,Ceremoniale Basilicae S. Petri,NIL,Q17624406,cattedrale di San Paolo — ,T
+Ministral-8B (local),359,34,Brevia,NIL,Q19894488,Breviario romano — ,W
+Ministral-8B (local),367,4,Etymologicum nominum hebraicorum quae in. SS. Scripturis occurrunt,NIL,Q175630,Etymologicum Magnum — ,W
+Ministral-8B (local),368,4,Collationes et Sermones Sacri vari,NIL,Q1108918,Collationes in Hexaemeron — ,W
+Ministral-8B (local),369,24,Dialogi,NIL,Q111994155,Dialoghi — opera di papa Gregorio I,P
+Ministral-8B (local),372,4,Breviarium Monasticum ord Vallisumbrosae,NIL,Q19819518,Breviario di San Michele della Chiusa — ,W
+Ministral-8B (local),379,10,dererum natura,NIL,Q861986,De rerum natura — poema didascalico di Lucrezio,W
+Ministral-8B (local),379,29,Psalterium,NIL,Q956165,salterio — ,G
+Ministral-8B (local),382,14,Dialogus,NIL,Q12714227,Dialogus de musica — ,W
+Ministral-8B (local),383,24,Oraculum de novo Saeculo,NIL,Q12772608, — ,T
+Ministral-8B (local),394,4,Constitutiones Ecclesiasticae,NIL,Q620033,Costituzioni apostoliche — ,W
+Ministral-8B (local),413,23,"varios Tractatus continens, Theologico-Morales, et fragmenta quaedam poetica, et excerpta",NIL,Q2217259,manoscritto miscellaneo — manoscritto che contiene più opere,G
+Ministral-8B (local),417,25,Dialogi de Anima,NIL,Q42188867,Dialoghi — opera letteraria di papa Gregorio I,W
+Ministral-8B (local),430,12,de bene moriendo,NIL,Q3704091,De bono mortis — opera di Ambrogio di Milano,W
+Ministral-8B (local),431,14,Quaestiones super confessionem,NIL,Q2121946, — ,T
+Ministral-8B (local),434,4,Evangelia,NIL,Q34274,Vangelo — libro che racconta la vita e la predicazione di Gesù di Nazareth,G
+Ministral-8B (local),434,24,Collationes,NIL,Q2982736,collazione — ,G
+Ministral-8B (local),446,32,Summa,NIL,Q653871,Summa Theologiae — opera di Tommaso d'Aquino,W
+Ministral-8B (local),448,26,Excerpta,NIL,Q1385610,escerto — ,G
+Ministral-8B (local),451,4,Homiliae super Joh. Evangelistam,NIL,Q111994009,Homiliae in Hiezechihelem profetam — ,W
+Ministral-8B (local),456,4,"Officium B. M. Virginis, et Mortuorum",NIL,Q174361,Libro dei morti — testo sacro egizio,W
+Ministral-8B (local),470,20,Dialogus,NIL,Q131395,dialogo — discorso tra due o più persone,G
+Ministral-8B (local),471,4,Caeremoniale liturgicum,NIL,Q911124,Caeremoniale Episcoporum — libro liturgico cattolico,W
+Ministral-8B (local),481,4,"Orationes quaedam, et preces sacrae",NIL,Q3896681,Partitiones oratoriae — opera di Marco Tullio Cicerone,W
+Ministral-8B (local),497,24,Orationes,NIL,Q3896681,Partitiones oratoriae — opera di Marco Tullio Cicerone,W
+Ministral-8B (local),503,14,Epistolae ad familiares,NIL,Q428132,Epistulae ad familiares — opera di Cicerone,P
+Ministral-8B (local),504,40,de Senecture,NIL,Q1051232,Cato Maior de senectute — opera di Marco Tullio Cicerone,P
+Ministral-8B (local),509,14,Questiones Tusculanae,NIL,Q1233156,Tusculanae disputationes — opera di Marco Tullio Cicerone,P
+Ministral-8B (local),509,49,Philppica octava,NIL,Q749054,Filippiche — orazioni di Demostene,P
+Ministral-8B (local),510,14,Quaestiones Tusculanae,NIL,Q1233156,Tusculanae disputationes — opera di Marco Tullio Cicerone,P
+Ministral-8B (local),516,14,de Senectute,NIL,Q3594159,Opere di Cicerone — ,W
+Ministral-8B (local),1036,11,la Divina commedia,NIL,Q1067,"Dante Alighieri — poeta, scrittore e politico fiorentino, considerato il padre della lingua italiana (1265-1321)",T
+Ministral-8B (local),1061,15,Decamerone,NIL,Q16438,Decameron — opera di Giovanni Boccaccio,P
+Ministral-8B (local),1174,20,Consilia Medica,NIL,Q1180144,De medicina — opera di Aulo Cornelio Celso,W
+Ministral-8B (local),1231,22,Orthographia,NIL,Q43091,ortografia — norma linguistica,G
+Ministral-8B (local),1232,15,Eclogae ad Donatum Apenninigenam,NIL,Q921273,Egloghe — coppia di ecloghe latine di Dante Alighieri,W
+Ministral-8B (local),1240,59,Epistolae,NIL,Q215495,"epistola — lettera elegante e formale, praticata come genere letterario",G
+Ministral-8B (local),1251,5,Epistole e Vangeli volgarizz,NIL,Q30898323,Lettere copernicane — lettere di Galileo Galilei,W
+Ministral-8B (local),1270,5,Trattati morali e rettorici,NIL,Q384515,"trattato — forma di saggio monografico, spesso con scopi didattici",G
+Ministral-8B (local),1296,5,Vita di S. Gio. Batista,NIL,Q11954907,Vita Christi — ,W
+Ministral-8B (local),1349,5,Apocalisse di S. Gio,NIL,Q42040,"Apocalisse di Giovanni — ventiseiesimo ed ultimo libro del Nuovo Testamento, ultimo libro della Bibbia cristiana",P
+Ministral-8B (local),1350,5,Gradi di S. Girolamo,NIL,Q11610699,San Girolamo dei Croati — titolo cardinalizio presbiterale,T
+Ministral-8B (local),1360,17,Morali parte 3,NIL,Q360184,Cristóbal de Morales — compositore spagnolo,T
+Ministral-8B (local),1421,17,Dialoghi Volgarizzati,NIL,Q42188867,Dialoghi — opera letteraria di papa Gregorio I,P
+Ministral-8B (local),1444,17,Regola Latina e Volgare,NIL,Q644892,Regola di sant'Agostino — complesso di scritti attribuiti a Sant'Agostino,W
+Ministral-8B (local),1512,5,Meditazioni sacre,NIL,Q5110342,meditazione cristiana — ,G
+Ministral-8B (local),1554,18,prima Deca,NIL,Q1249682,editio princeps — prima edizione a stampa di un testo,G
+Ministral-8B (local),1592,5,Astrologia,NIL,Q34362,astrologia — Studio dei corpi celesti interpretati in forma simbolica in rapporto agli eventi umani,G
+Ministral-8B (local),1675,5,Miracoli della Madonna,NIL,Q3842685,Madonna della Scala — titolo con cui è venerata la Vergine Maria,T
+gpt-oss-120b (API),224,4,Lectionarium secundum anni circulum,NIL,Q284465,lezionario — elencazione sistematica dei brani delle Sacre Scritture,G
+gpt-oss-120b (API),247,24,Epistolae,NIL,Q3730668,Epistulae — ,W
+gpt-oss-120b (API),253,27,Compendium Theologiae,NIL,Q2990401,Compendio di teologia — Sintesi della Summa Theologiae,W
+gpt-oss-120b (API),257,4,Synodus Dioecesan,NIL,Q3508866,sinodo diocesiano — ,G
+gpt-oss-120b (API),276,14,translatio de Tractatu,NIL,Q7553,traduzione — interpretazione del significato di un testo e la successiva produzione di un nuovo testo in un'altra lingua,G
+gpt-oss-120b (API),276,49,Epithalamicis,NIL,Q686027,"epitalamio — genere letterario, canto nuziale",G
+gpt-oss-120b (API),291,4,Psalterium,NIL,Q41064,Libro dei Salmi — libro della Bibbia,P
+gpt-oss-120b (API),293,4,S. Matthaei Evangelium,NIL,Q392302,"Vangelo secondo Matteo — 1 dei 4 vangeli canonici, parte del Nuovo Testamento della Bibbia",P
+gpt-oss-120b (API),293,62,Evang. S. Johanni,NIL,Q36766,"Vangelo secondo Giovanni — 1 dei 4 vangeli canonici, parte del Nuovo Testamento della Bibbia",P
+gpt-oss-120b (API),299,4,Missale,NIL,Q833590,messale — libro liturgico,G
+gpt-oss-120b (API),305,25,Epistolae.,NIL,Q215495,"epistola — lettera elegante e formale, praticata come genere letterario",G
+gpt-oss-120b (API),321,17,chronici epitome,NIL,Q124761,epitome — versione abbreviata di un'opera letteraria,G
+gpt-oss-120b (API),327,4,Computus ecclesiasticus,NIL,Q25402507,Computo ecclesiastico — ,G
+gpt-oss-120b (API),333,4,"Vitae S. Ioannis Gualberti Abbatis, S. Bernardi et aliorum",NIL,Q19721374,Storie della vita di san Giovanni Gualberto — dipinto di Giovanni del Biondo,T
+gpt-oss-120b (API),335,4,Sentenze et notabili de’ SS.,NIL,Q43115,santo — persona distinta per la sua elevatezza spirituale e proposta ai credenti come modello di vita,G
+gpt-oss-120b (API),350,67,Aesopi fabulae,VIAF64013451,Q865902,Favole di Esopo — raccolta di favole attribuite a Esopo,P
+gpt-oss-120b (API),359,34,Brevia,NIL,Q225672,breviario — libro liturgico,G
+gpt-oss-120b (API),369,24,Dialogi,NIL,Q42188867,Dialoghi — opera letteraria di papa Gregorio I,P
+gpt-oss-120b (API),379,10,dererum natura,NIL,Q861986,De rerum natura — poema didascalico di Lucrezio,W
+gpt-oss-120b (API),379,29,Psalterium,NIL,Q41064,Libro dei Salmi — libro della Bibbia,P
+gpt-oss-120b (API),434,4,Evangelia,NIL,Q34274,Vangelo — libro che racconta la vita e la predicazione di Gesù di Nazareth,G
+gpt-oss-120b (API),434,24,Collationes,NIL,Q1108918,Collationes in Hexaemeron — ,W
+gpt-oss-120b (API),446,32,Summa,NIL,Q1788124,summa — ,G
+gpt-oss-120b (API),503,14,Epistolae ad familiares,NIL,Q428132,Epistulae ad familiares — opera di Cicerone,P
+gpt-oss-120b (API),504,40,de Senecture,NIL,Q1051232,Cato Maior de senectute — opera di Marco Tullio Cicerone,P
+gpt-oss-120b (API),509,14,Questiones Tusculanae,NIL,Q1233156,Tusculanae disputationes — opera di Marco Tullio Cicerone,P
+gpt-oss-120b (API),509,49,Philppica octava,NIL,Q604091,Filippiche — orazioni di Marco Tullio Cicerone,W
+gpt-oss-120b (API),510,14,Quaestiones Tusculanae,NIL,Q1233156,Tusculanae disputationes — opera di Marco Tullio Cicerone,P
+gpt-oss-120b (API),516,14,de Senectute,NIL,Q1051232,Cato Maior de senectute — opera di Marco Tullio Cicerone,P
+gpt-oss-120b (API),1036,11,la Divina commedia,NIL,Q40185,Divina Commedia — poema di Dante Alighieri,P
+gpt-oss-120b (API),1061,15,Decamerone,NIL,Q16438,Decameron — opera di Giovanni Boccaccio,P
+gpt-oss-120b (API),1231,22,Orthographia,NIL,Q43091,ortografia — norma linguistica,G
+gpt-oss-120b (API),1232,15,Eclogae ad Donatum Apenninigenam,NIL,Q3047053,Ecloga — ,W
+gpt-oss-120b (API),1240,59,Epistolae,NIL,Q3730668,Epistulae — ,W
+gpt-oss-120b (API),1349,5,Apocalisse di S. Gio,NIL,Q42040,"Apocalisse di Giovanni — ventiseiesimo ed ultimo libro del Nuovo Testamento, ultimo libro della Bibbia cristiana",P
+gpt-oss-120b (API),1360,17,Morali parte 3,NIL,Q651941,Moralia — insieme di opere di Plutarco,W
+gpt-oss-120b (API),1592,5,Astrologia,NIL,Q34362,astrologia — Studio dei corpi celesti interpretati in forma simbolica in rapporto agli eventi umani,G
+gpt-oss-120b (API),1618,5,"Boezio, volgarizzato",NIL,Q102851,Severino Boezio — filosofo romano,T
+DeepSeek-V4-Pro (API),224,4,Lectionarium secundum anni circulum,NIL,Q284465,lezionario — elencazione sistematica dei brani delle Sacre Scritture,G
+DeepSeek-V4-Pro (API),291,4,Psalterium,NIL,Q41064,Libro dei Salmi — libro della Bibbia,P
+DeepSeek-V4-Pro (API),293,4,S. Matthaei Evangelium,NIL,Q392302,"Vangelo secondo Matteo — 1 dei 4 vangeli canonici, parte del Nuovo Testamento della Bibbia",P
+DeepSeek-V4-Pro (API),293,62,Evang. S. Johanni,NIL,Q36766,"Vangelo secondo Giovanni — 1 dei 4 vangeli canonici, parte del Nuovo Testamento della Bibbia",P
+DeepSeek-V4-Pro (API),299,4,Missale,NIL,Q833590,messale — libro liturgico,G
+DeepSeek-V4-Pro (API),305,25,Epistolae.,NIL,Q3730664,Epistolario di San Cipriano — lettere di Cipriano di Cartagine,P
+DeepSeek-V4-Pro (API),321,17,chronici epitome,NIL,Q124761,epitome — versione abbreviata di un'opera letteraria,G
+DeepSeek-V4-Pro (API),327,4,Computus ecclesiasticus,NIL,Q25402507,Computo ecclesiastico — ,G
+DeepSeek-V4-Pro (API),350,67,Aesopi fabulae,VIAF64013451,Q865902,Favole di Esopo — raccolta di favole attribuite a Esopo,P
+DeepSeek-V4-Pro (API),359,34,Brevia,NIL,Q2268531,breve apostolico — ,G
+DeepSeek-V4-Pro (API),369,24,Dialogi,NIL,Q42188867,Dialoghi — opera letteraria di papa Gregorio I,P
+DeepSeek-V4-Pro (API),434,4,Evangelia,NIL,Q34274,Vangelo — libro che racconta la vita e la predicazione di Gesù di Nazareth,G
+DeepSeek-V4-Pro (API),471,4,Caeremoniale liturgicum,NIL,Q911124,Caeremoniale Episcoporum — libro liturgico cattolico,W
+DeepSeek-V4-Pro (API),503,14,Epistolae ad familiares,NIL,Q428132,Epistulae ad familiares — opera di Cicerone,P
+DeepSeek-V4-Pro (API),504,40,de Senecture,NIL,Q1051232,Cato Maior de senectute — opera di Marco Tullio Cicerone,P
+DeepSeek-V4-Pro (API),509,14,Questiones Tusculanae,NIL,Q1233156,Tusculanae disputationes — opera di Marco Tullio Cicerone,P
+DeepSeek-V4-Pro (API),510,14,Quaestiones Tusculanae,NIL,Q1233156,Tusculanae disputationes — opera di Marco Tullio Cicerone,P
+DeepSeek-V4-Pro (API),516,14,de Senectute,NIL,Q1051232,Cato Maior de senectute — opera di Marco Tullio Cicerone,P
+DeepSeek-V4-Pro (API),1036,11,la Divina commedia,NIL,Q40185,Divina Commedia — poema di Dante Alighieri,P
+DeepSeek-V4-Pro (API),1061,15,Decamerone,NIL,Q16438,Decameron — opera di Giovanni Boccaccio,P
+DeepSeek-V4-Pro (API),1349,5,Apocalisse di S. Gio,NIL,Q42040,"Apocalisse di Giovanni — ventiseiesimo ed ultimo libro del Nuovo Testamento, ultimo libro della Bibbia cristiana",P
+DeepSeek-V4-Pro (API),1421,17,Dialoghi Volgarizzati,NIL,Q42188867,Dialoghi — opera letteraria di papa Gregorio I,P
+DeepSeek-V4-Pro (API),1592,5,Astrologia,NIL,Q34362,astrologia — Studio dei corpi celesti interpretati in forma simbolica in rapporto agli eventi umani,G
+DeepSeek-V4-Pro (API),1618,5,"Boezio, volgarizzato",NIL,Q102851,Severino Boezio — filosofo romano,T

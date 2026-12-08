@@ -1,0 +1,15 @@
+{
+  "json_f": "/content/el_minimal/results/candidates/candidates_test_top50_it.json",
+  "dataset_path": "/content/el_minimal/data/PRIMA_OUVRAGE",
+  "output_dir": "/content/el_minimal/results/deepseek_api",
+  "backend": "api",
+  "model_id": "deepseek-v4-pro",
+  "base_url": "https://api.deepseek.com",
+  "hf_token": "***",
+  "load_4bit": 0,
+  "api_key_env": "DEEPSEEK_API_KEY",
+  "extra_body": "{\"thinking\": {\"type\": \"disabled\"}}",
+  "extra_tokens": 2048,
+  "threshold": 0,
+  "n_candidates": 20
+}

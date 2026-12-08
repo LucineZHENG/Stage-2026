@@ -1,0 +1,113 @@
+doc_id,start_pos,end_pos,surface,gt_id,type,identifier,title,answer,score,stage
+224,4,39,Lectionarium secundum anni circulum,NIL,ouvrage,Q284465,lezionario,"{""wikipedia_page"":""lezionario"",""wikidata_id"":""Q284465""}",18.623180389404297,linked
+225,4,26,Passionarium Sanctorum,NIL,ouvrage,NIL,Passionarium Sanctorum,no,0,nil_stage1
+233,17,32,de Civitate Dei,Q212318,ouvrage,Q212318,La città di Dio,"{""wikipedia_page"":""La città di Dio"",""wikidata_id"":""Q212318""}",16.25354766845703,linked
+235,20,37,vetus Testamentum,Q19786,ouvrage,Q19786,Antico Testamento,"{""wikipedia_page"":""Antico Testamento"",""wikidata_id"":""Q19786""}",18.294261932373047,linked
+236,21,43,Historia Ecclesiastica,NIL,ouvrage,NIL,Historia Ecclesiastica,"{""wikipedia_page"":"""",""wikidata_id"":""""}",0,nil_stage2
+239,13,30,Novum Testamentum,Q18813,ouvrage,Q18813,Nuovo Testamento,"{""wikipedia_page"":""Nuovo Testamento"", ""wikidata_id"":""Q18813""}",31.70063591003418,linked
+247,24,33,Epistolae,NIL,ouvrage,Q3730668,Epistulae,"{""wikipedia_page"":""Epistulae"",""wikidata_id"":""Q3730668""}",27.097997665405273,linked
+249,22,48,Commentaria in Apocalypsim,NIL,ouvrage,NIL,Commentaria in Apocalypsim,no,0,nil_stage1
+250,14,33,Compendium Moralium,NIL,ouvrage,NIL,Compendium Moralium,no,0,nil_stage1
+251,4,18,Sermones Sacri,NIL,ouvrage,NIL,Sermones Sacri,no,0,nil_stage1
+253,27,48,Compendium Theologiae,NIL,ouvrage,Q2990401,Compendio di teologia,"{""wikipedia_page"":""Compendio di teologia"", ""wikidata_id"":""Q2990401""}",26.07394790649414,linked
+257,4,21,Synodus Dioecesan,NIL,ouvrage,Q3508866,sinodo diocesiano,"{""wikipedia_page"":""sinodo diocesiano"", ""wikidata_id"":""Q3508866""}",21.93034553527832,linked
+275,14,26,in Matthaeum,NIL,ouvrage,NIL,in Matthaeum,no,0,nil_stage1
+276,14,36,translatio de Tractatu,NIL,ouvrage,Q7553,traduzione,"{""wikipedia_page"":""traduzione"", ""wikidata_id"":""Q7553""}",19.743938446044922,linked
+276,49,62,Epithalamicis,NIL,ouvrage,Q686027,epitalamio,"{""wikipedia_page"":""epitalamio"", ""wikidata_id"":""Q686027""}",20.427623748779297,linked
+286,31,44,opera quaedam,NIL,ouvrage,NIL,opera quaedam,no,0,nil_stage1
+291,4,14,Psalterium,NIL,ouvrage,Q41064,Libro dei Salmi,"{""wikipedia_page"":""Libro dei Salmi"", ""wikidata_id"":""Q41064""}",24.07293701171875,linked
+293,4,26,S. Matthaei Evangelium,NIL,ouvrage,Q392302,Vangelo secondo Matteo,"{ ""wikipedia_page"": ""Vangelo secondo Matteo"", ""wikidata_id"": ""Q392302"" }",24.80748748779297,linked
+293,62,79,Evang. S. Johanni,NIL,ouvrage,Q36766,Vangelo secondo Giovanni,"{""wikipedia_page"":""Vangelo secondo Giovanni"", ""wikidata_id"":""Q36766""}",30.17044448852539,linked
+297,4,17,Martyrologium,Q14705108,ouvrage,Q431193,Martirologio,"{""wikipedia_page"":""Martirologio"", ""wikidata_id"":""Q431193""}",26.722469329833984,linked
+299,4,11,Missale,NIL,ouvrage,Q833590,messale,"{""wikipedia_page"":""messale"", ""wikidata_id"":""Q833590""}",24.83321189880371,linked
+304,4,18,Sermones Sacri,NIL,ouvrage,NIL,Sermones Sacri,no,0,nil_stage1
+305,25,35,Epistolae.,NIL,ouvrage,Q215495,epistola,"{""wikipedia_page"":""epistola"", ""wikidata_id"":""Q215495""}",23.9906063079834,linked
+309,4,39,Psalterium et officia Ecclesiastica,NIL,ouvrage,NIL,Psalterium et officia Ecclesiastica,no,0,nil_stage1
+310,4,19,Passionarium SS,NIL,ouvrage,NIL,Passionarium SS,no,0,nil_stage1
+312,24,35,opera varia,NIL,ouvrage,NIL,opera varia,no,0,nil_stage1
+318,4,37,De conditionibus ad rite sumendam,NIL,ouvrage,NIL,De conditionibus ad rite sumendam,no,0,nil_stage1
+321,17,33,chronici epitome,NIL,ouvrage,Q124761,epitome,"{""wikipedia_page"":""epitome"", ""wikidata_id"":""Q124761""}",16.92477798461914,linked
+327,4,27,Computus ecclesiasticus,NIL,ouvrage,Q25402507,Computo ecclesiastico,"{""wikipedia_page"":""Computo ecclesiastico"", ""wikidata_id"":""Q25402507""}",22.285669326782227,linked
+332,4,29,Conciones quadragesimales,NIL,ouvrage,NIL,Conciones quadragesimales,no,0,nil_stage1
+333,4,62,"Vitae S. Ioannis Gualberti Abbatis, S. Bernardi et aliorum",NIL,ouvrage,Q19721374,Storie della vita di san Giovanni Gualberto,"{ ""wikipedia_page"": ""Storie della vita di san Giovanni Gualberto"", ""wikidata_id"": ""Q19721374"" }",17.43882942199707,linked
+334,25,40,vita S. Nicolai,NIL,ouvrage,NIL,vita S. Nicolai,no,0,nil_stage1
+335,4,32,Sentenze et notabili de’ SS.,NIL,ouvrage,Q43115,santo,"{""wikipedia_page"":""santo"", ""wikidata_id"":""Q43115""}",18.394691467285156,linked
+338,22,39,chronicon et alia,NIL,ouvrage,NIL,chronicon et alia,no,0,nil_stage1
+342,26,73,Defensio Apostolicae potestatis contra Lutherum,NIL,ouvrage,NIL,Defensio Apostolicae potestatis contra Lutherum,no,0,nil_stage1
+343,4,42,Tractatus varii de diversis virtutibus,NIL,ouvrage,NIL,Tractatus varii de diversis virtutibus,no,0,nil_stage1
+350,22,56,de virtute activa et contemplativa,NIL,ouvrage,NIL,de virtute activa et contemplativa,no,0,nil_stage1
+350,67,81,Aesopi fabulae,NIL,ouvrage,Q865902,Favole di Esopo,"{""wikipedia_page"":""Favole di Esopo"", ""wikidata_id"":""Q865902""}",21.7634220123291,linked
+351,21,62,oratio ad juvenes de huma nioribus studii,NIL,ouvrage,NIL,oratio ad juvenes de huma nioribus studii,no,0,nil_stage1
+351,83,114,de quatuor Sectis philosophorum,NIL,ouvrage,NIL,de quatuor Sectis philosophorum,no,0,nil_stage1
+356,4,34,Ceremoniale Basilicae S. Petri,NIL,ouvrage,NIL,Ceremoniale Basilicae S. Petri,no,0,nil_stage1
+359,34,40,Brevia,NIL,ouvrage,Q225672,breviario,"{""wikipedia_page"":""breviario"", ""wikidata_id"":""Q225672""}",15.796957015991211,linked
+367,4,70,Etymologicum nominum hebraicorum quae in. SS. Scripturis occurrunt,NIL,ouvrage,NIL,Etymologicum nominum hebraicorum quae in. SS. Scripturis occurrunt,no,0,nil_stage1
+368,4,38,Collationes et Sermones Sacri vari,NIL,ouvrage,NIL,Collationes et Sermones Sacri vari,no,0,nil_stage1
+369,24,31,Dialogi,NIL,ouvrage,Q42188867,Dialoghi,"{""wikipedia_page"":""Dialoghi"",""wikidata_id"":""Q42188867""}",27.41111183166504,linked
+372,4,44,Breviarium Monasticum ord Vallisumbrosae,NIL,ouvrage,NIL,Breviarium Monasticum ord Vallisumbrosae,no,0,nil_stage1
+379,10,24,dererum natura,NIL,ouvrage,Q861986,De rerum natura,"{""wikipedia_page"":""De rerum natura"", ""wikidata_id"":""Q861986""}",6.497194766998291,linked
+379,29,39,Psalterium,NIL,ouvrage,Q41064,Libro dei Salmi,"{""wikipedia_page"":""Libro dei Salmi"", ""wikidata_id"":""Q41064""}",20.36812400817871,linked
+382,14,22,Dialogus,NIL,ouvrage,NIL,Dialogus,no,0,nil_stage1
+383,24,48,Oraculum de novo Saeculo,NIL,ouvrage,NIL,Oraculum de novo Saeculo,no,0,nil_stage1
+394,4,33,Constitutiones Ecclesiasticae,NIL,ouvrage,NIL,Constitutiones Ecclesiasticae,no,0,nil_stage1
+401,15,43,Praelectiones Ecclesiasticae,NIL,ouvrage,NIL,Praelectiones Ecclesiasticae,no,0,nil_stage1
+406,34,42,Sermones,NIL,ouvrage,NIL,Sermones,no,0,nil_stage1
+413,23,112,"varios Tractatus continens, Theologico-Morales, et fragmenta quaedam poetica, et excerpta",NIL,ouvrage,NIL,"varios Tractatus continens, Theologico-Morales, et fragmenta quaedam poetica, et excerpta",no,0,nil_stage1
+417,25,41,Dialogi de Anima,NIL,ouvrage,NIL,Dialogi de Anima,no,0,nil_stage1
+426,4,37,"Evangelia, et Epistolae D. Paulli",NIL,ouvrage,NIL,"Evangelia, et Epistolae D. Paulli",no,0,nil_stage1
+430,12,28,de bene moriendo,NIL,ouvrage,NIL,de bene moriendo,no,0,nil_stage1
+431,14,44,Quaestiones super confessionem,NIL,ouvrage,NIL,Quaestiones super confessionem,no,0,nil_stage1
+432,4,27,Officium B. M. Virginis,NIL,ouvrage,NIL,Officium B. M. Virginis,no,0,nil_stage1
+434,4,13,Evangelia,NIL,ouvrage,Q34274,Vangelo,"{""wikipedia_page"":""Vangelo"",""wikidata_id"":""Q34274""}",24.750877380371094,linked
+434,24,35,Collationes,NIL,ouvrage,Q1108918,Collationes in Hexaemeron,"{""wikipedia_page"":""Collationes in Hexaemeron"",""wikidata_id"":""Q1108918""}",17.132680892944336,linked
+442,30,58,de Iustificatione Peccatoris,NIL,ouvrage,NIL,de Iustificatione Peccatoris,no,0,nil_stage1
+446,32,37,Summa,NIL,ouvrage,Q1788124,summa,"{""wikipedia_page"":""summa"",""wikidata_id"":""Q1788124""}",24.938865661621094,linked
+448,26,34,Excerpta,NIL,ouvrage,NIL,Excerpta,no,0,nil_stage1
+451,4,36,Homiliae super Joh. Evangelistam,NIL,ouvrage,NIL,Homiliae super Joh. Evangelistam,no,0,nil_stage1
+456,4,41,"Officium B. M. Virginis, et Mortuorum",NIL,ouvrage,NIL,"Officium B. M. Virginis, et Mortuorum",no,0,nil_stage1
+457,4,27,Officium B. M. Virginia,NIL,ouvrage,NIL,Officium B. M. Virginia,no,0,nil_stage1
+459,4,22,Breviarium Romanum,Q19894488,ouvrage,Q19894488,Breviario romano,"{""wikipedia_page"":""Breviario romano"", ""wikidata_id"":""Q19894488""}",34.76327896118164,linked
+468,4,27,Officium B. M. Virginis,NIL,ouvrage,NIL,Officium B. M. Virginis,no,0,nil_stage1
+469,4,27,Officium B. M. Virginis,NIL,ouvrage,NIL,Officium B. M. Virginis,no,0,nil_stage1
+470,20,28,Dialogus,NIL,ouvrage,NIL,Dialogus,no,0,nil_stage1
+471,4,27,Caeremoniale liturgicum,NIL,ouvrage,NIL,Caeremoniale liturgicum,no,0,nil_stage1
+481,4,39,"Orationes quaedam, et preces sacrae",NIL,ouvrage,NIL,"Orationes quaedam, et preces sacrae",no,0,nil_stage1
+494,24,30,Aeneis,Q60220,ouvrage,Q60220,Eneide,"{ ""wikipedia_page"": ""Eneide"", ""wikidata_id"": ""Q60220"" }",20.372310638427734,linked
+497,24,33,Orationes,NIL,ouvrage,NIL,Orationes,no,0,nil_stage1
+503,14,37,Epistolae ad familiares,NIL,ouvrage,Q428132,Epistulae ad familiares,"{""wikipedia_page"":""Epistulae ad familiares"", ""wikidata_id"":""Q428132""}",38.141239166259766,linked
+504,15,25,de Finibus,Q1180629,ouvrage,Q1180629,De finibus bonorum et malorum,"{""wikipedia_page"":""De finibus bonorum et malorum"", ""wikidata_id"":""Q1180629""}",20.194229125976562,linked
+504,27,38,de Amicitia,Q675210,ouvrage,Q675210,Laelius de amicitia,"{""wikipedia_page"":""Laelius de amicitia"", ""wikidata_id"":""Q675210""}",26.099773406982422,linked
+504,40,52,de Senecture,NIL,ouvrage,Q1051232,Cato Maior de senectute,"{""wikipedia_page"":""Cato Maior de senectute"",""wikidata_id"":""Q1051232""}",18.779308319091797,linked
+509,14,35,Questiones Tusculanae,NIL,ouvrage,Q1233156,Tusculanae disputationes,"{""wikipedia_page"":""Tusculanae disputationes"", ""wikidata_id"":""Q1233156""}",32.41892623901367,linked
+509,49,65,Philppica octava,NIL,ouvrage,Q604091,Filippiche,"{""wikipedia_page"":""Filippiche"", ""wikidata_id"":""Q604091""}",23.38276481628418,linked
+510,14,36,Quaestiones Tusculanae,NIL,ouvrage,Q1233156,Tusculanae disputationes,"{""wikipedia_page"":""Tusculanae disputationes"",""wikidata_id"":""Q1233156""}",33.00111770629883,linked
+516,14,26,de Senectute,NIL,ouvrage,Q1051232,Cato Maior de senectute,"{""wikipedia_page"":""Cato Maior de senectute"",""wikidata_id"":""Q1051232""}",22.26102066040039,linked
+519,14,27,De Inventione,Q324590,ouvrage,Q324590,De inventione,"{""wikipedia_page"":""De inventione"", ""wikidata_id"":""Q324590""}",32.95659637451172,linked
+1036,11,29,la Divina commedia,NIL,ouvrage,Q40185,Divina Commedia,"{""wikipedia_page"":""Divina Commedia"", ""wikidata_id"":""Q40185""}",25.3528995513916,linked
+1061,15,25,Decamerone,NIL,ouvrage,Q16438,Decameron,"{""wikipedia_page"":""Decameron"", ""wikidata_id"":""Q16438""}",22.19846534729004,linked
+1071,16,23,Ninfale,Q3877086,ouvrage,NIL,Ninfale,no,0,nil_stage1
+1174,20,35,Consilia Medica,NIL,ouvrage,NIL,Consilia Medica,no,0,nil_stage1
+1183,31,44,Studj diversi,NIL,ouvrage,NIL,Studj diversi,no,0,nil_stage1
+1231,22,34,Orthographia,NIL,ouvrage,Q43091,ortografia,"{""wikipedia_page"":""ortografia"", ""wikidata_id"":""Q43091""}",21.88075065612793,linked
+1232,15,47,Eclogae ad Donatum Apenninigenam,NIL,ouvrage,Q3047053,Ecloga,"{""wikipedia_page"":""Ecloga"",""wikidata_id"":""Q3047053""}",11.977239608764648,linked
+1240,59,68,Epistolae,NIL,ouvrage,Q3730668,Epistulae,"{""wikipedia_page"":""Epistulae"",""wikidata_id"":""Q3730668""}",19.083301544189453,linked
+1251,5,33,Epistole e Vangeli volgarizz,NIL,ouvrage,NIL,Epistole e Vangeli volgarizz,no,0,nil_stage1
+1270,5,32,Trattati morali e rettorici,NIL,ouvrage,NIL,Trattati morali e rettorici,{},0,nil_stage2
+1270,57,63,Eneide,Q60220,ouvrage,Q60220,Eneide,"{""wikipedia_page"":""Eneide"",""wikidata_id"":""Q60220""}",28.04962730407715,linked
+1296,5,28,Vita di S. Gio. Batista,NIL,ouvrage,NIL,Vita di S. Gio. Batista,no,0,nil_stage1
+1298,46,69,Esposizione dei Vangeli,NIL,ouvrage,NIL,Esposizione dei Vangeli,no,0,nil_stage1
+1349,5,25,Apocalisse di S. Gio,NIL,ouvrage,Q42040,Apocalisse di Giovanni,"{""wikipedia_page"":""Apocalisse di Giovanni"", ""wikidata_id"":""Q42040""}",17.372417449951172,linked
+1349,50,76,del governo della famiglia,NIL,ouvrage,NIL,del governo della famiglia,no,0,nil_stage1
+1350,5,25,Gradi di S. Girolamo,NIL,ouvrage,NIL,Gradi di S. Girolamo,no,0,nil_stage1
+1360,17,31,Morali parte 3,NIL,ouvrage,Q651941,Moralia,"{""wikipedia_page"":""Moralia"", ""wikidata_id"":""Q651941""}",19.68853187561035,linked
+1421,17,38,Dialoghi Volgarizzati,NIL,ouvrage,NIL,Dialoghi Volgarizzati,no,0,nil_stage1
+1439,14,34,Specchio de’ Peccati,Q136932245,ouvrage,NIL,Specchio de’ Peccati,no,0,nil_stage1
+1444,17,40,Regola Latina e Volgare,NIL,ouvrage,NIL,Regola Latina e Volgare,no,0,nil_stage1
+1512,5,22,Meditazioni sacre,NIL,ouvrage,NIL,Meditazioni sacre,no,0,nil_stage1
+1554,18,28,prima Deca,NIL,ouvrage,NIL,prima Deca,no,0,nil_stage1
+1592,20,33,Geta e Birria,NIL,ouvrage,NIL,Geta e Birria,no,0,nil_stage1
+1592,5,15,Astrologia,NIL,ouvrage,Q34362,astrologia,"{""wikipedia_page"":""astrologia"", ""wikidata_id"":""Q34362""}",21.115991592407227,linked
+1618,5,25,"Boezio, volgarizzato",NIL,ouvrage,Q102851,Severino Boezio,"{""wikipedia_page"":""Severino Boezio"", ""wikidata_id"":""Q102851""}",17.031675338745117,linked
+1630,18,37,Morali volgarizzati,NIL,ouvrage,NIL,Morali volgarizzati,no,0,nil_stage1
+1675,5,27,Miracoli della Madonna,NIL,ouvrage,NIL,Miracoli della Madonna,no,0,nil_stage1
+1507,23,51,Trattato de’ peccati mortali,NIL,ouvrage,NIL,Trattato de’ peccati mortali,no,0,nil_stage1

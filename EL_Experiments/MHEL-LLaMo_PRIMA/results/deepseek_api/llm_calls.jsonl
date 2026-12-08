@@ -1,0 +1,146 @@
+{"key": "224:4:1", "response": "yes", "seconds": 1.2, "prompt_tokens": 1037, "completion_tokens": 1}
+{"key": "224:4:2", "response": "```json\n{\"wikipedia_page\":\"lezionario\",\"wikidata_id\":\"Q284465\"}\n```", "seconds": 0.74, "prompt_tokens": 1123, "completion_tokens": 21}
+{"key": "225:4:1", "response": "no", "seconds": 2.39, "prompt_tokens": 1091, "completion_tokens": 1}
+{"key": "233:17:1", "response": "yes", "seconds": 0.97, "prompt_tokens": 1196, "completion_tokens": 1}
+{"key": "233:17:2", "response": "```json\n{\"wikipedia_page\":\"La città di Dio\",\"wikidata_id\":\"Q212318\"}\n```", "seconds": 1.24, "prompt_tokens": 1282, "completion_tokens": 22}
+{"key": "235:20:1", "response": "yes", "seconds": 1.3, "prompt_tokens": 1010, "completion_tokens": 1}
+{"key": "235:20:2", "response": "```json\n{\"wikipedia_page\":\"Antico Testamento\",\"wikidata_id\":\"Q19786\"}\n```", "seconds": 1.76, "prompt_tokens": 1096, "completion_tokens": 22}
+{"key": "236:21:1", "response": "no", "seconds": 1.11, "prompt_tokens": 1020, "completion_tokens": 1}
+{"key": "239:13:1", "response": "yes", "seconds": 1.4, "prompt_tokens": 1175, "completion_tokens": 1}
+{"key": "239:13:2", "response": "```json\n{\"wikipedia_page\":\"Nuovo Testamento\",\"wikidata_id\":\"Q18813\"}\n```", "seconds": 1.21, "prompt_tokens": 1261, "completion_tokens": 22}
+{"key": "247:24:1", "response": "no", "seconds": 1.32, "prompt_tokens": 1088, "completion_tokens": 1}
+{"key": "249:22:1", "response": "no", "seconds": 1.02, "prompt_tokens": 1031, "completion_tokens": 1}
+{"key": "250:14:1", "response": "no", "seconds": 1.39, "prompt_tokens": 939, "completion_tokens": 1}
+{"key": "251:4:1", "response": "no", "seconds": 1.44, "prompt_tokens": 947, "completion_tokens": 1}
+{"key": "253:27:1", "response": "no", "seconds": 1.31, "prompt_tokens": 1033, "completion_tokens": 1}
+{"key": "257:4:1", "response": "no", "seconds": 0.6, "prompt_tokens": 1028, "completion_tokens": 1}
+{"key": "275:14:1", "response": "no", "seconds": 1.4, "prompt_tokens": 1104, "completion_tokens": 1}
+{"key": "276:14:1", "response": "no", "seconds": 0.97, "prompt_tokens": 1141, "completion_tokens": 1}
+{"key": "276:49:1", "response": "no", "seconds": 1.35, "prompt_tokens": 1092, "completion_tokens": 1}
+{"key": "286:31:1", "response": "no", "seconds": 1.52, "prompt_tokens": 1061, "completion_tokens": 1}
+{"key": "291:4:1", "response": "yes", "seconds": 1.49, "prompt_tokens": 947, "completion_tokens": 1}
+{"key": "291:4:2", "response": "```json\n{\"wikipedia_page\":\"Libro dei Salmi\",\"wikidata_id\":\"Q41064\"}\n```", "seconds": 1.55, "prompt_tokens": 1033, "completion_tokens": 23}
+{"key": "293:4:1", "response": "yes", "seconds": 2.72, "prompt_tokens": 1194, "completion_tokens": 1}
+{"key": "293:4:2", "response": "```json\n{\"wikipedia_page\":\"Vangelo secondo Matteo\",\"wikidata_id\":\"Q392302\"}\n```", "seconds": 1.02, "prompt_tokens": 1280, "completion_tokens": 23}
+{"key": "293:62:1", "response": "yes", "seconds": 1.43, "prompt_tokens": 1121, "completion_tokens": 1}
+{"key": "293:62:2", "response": "```json\n{\"wikipedia_page\":\"Vangelo secondo Giovanni\",\"wikidata_id\":\"Q36766\"}\n```", "seconds": 0.87, "prompt_tokens": 1207, "completion_tokens": 22}
+{"key": "297:4:1", "response": "yes", "seconds": 1.32, "prompt_tokens": 974, "completion_tokens": 1}
+{"key": "297:4:2", "response": "```json\n{\"wikipedia_page\":\"Martirologio\", \"wikidata_id\":\"Q431193\"}\n```", "seconds": 1.53, "prompt_tokens": 1060, "completion_tokens": 23}
+{"key": "299:4:1", "response": "yes", "seconds": 1.58, "prompt_tokens": 1020, "completion_tokens": 1}
+{"key": "299:4:2", "response": "```json\n{\"wikipedia_page\":\"messale\", \"wikidata_id\":\"Q833590\"}\n```", "seconds": 1.74, "prompt_tokens": 1106, "completion_tokens": 21}
+{"key": "304:4:1", "response": "no", "seconds": 1.13, "prompt_tokens": 1051, "completion_tokens": 1}
+{"key": "305:25:1", "response": "yes", "seconds": 0.76, "prompt_tokens": 1076, "completion_tokens": 1}
+{"key": "305:25:2", "response": "```json\n{\"wikipedia_page\":\"Epistolario di San Cipriano\",\"wikidata_id\":\"Q3730664\"}\n```", "seconds": 1.57, "prompt_tokens": 1162, "completion_tokens": 29}
+{"key": "309:4:1", "response": "no", "seconds": 1.54, "prompt_tokens": 1056, "completion_tokens": 1}
+{"key": "310:4:1", "response": "no", "seconds": 1.51, "prompt_tokens": 963, "completion_tokens": 1}
+{"key": "312:24:1", "response": "no", "seconds": 0.82, "prompt_tokens": 1039, "completion_tokens": 1}
+{"key": "318:4:1", "response": "no", "seconds": 1.3, "prompt_tokens": 993, "completion_tokens": 1}
+{"key": "321:17:1", "response": "yes", "seconds": 1.39, "prompt_tokens": 1091, "completion_tokens": 1}
+{"key": "321:17:2", "response": "```json\n{\"wikipedia_page\":\"epitome\",\"wikidata_id\":\"Q124761\"}\n```", "seconds": 1.24, "prompt_tokens": 1177, "completion_tokens": 21}
+{"key": "327:4:1", "response": "yes", "seconds": 0.87, "prompt_tokens": 1054, "completion_tokens": 1}
+{"key": "327:4:2", "response": "```json\n{\"wikipedia_page\":\"Computo ecclesiastico\",\"wikidata_id\":\"Q25402507\"}\n```", "seconds": 1.63, "prompt_tokens": 1140, "completion_tokens": 24}
+{"key": "332:4:1", "response": "no", "seconds": 1.42, "prompt_tokens": 988, "completion_tokens": 1}
+{"key": "333:4:1", "response": "no", "seconds": 0.77, "prompt_tokens": 1068, "completion_tokens": 1}
+{"key": "334:25:1", "response": "no", "seconds": 1.35, "prompt_tokens": 1137, "completion_tokens": 1}
+{"key": "335:4:1", "response": "no", "seconds": 1.32, "prompt_tokens": 982, "completion_tokens": 1}
+{"key": "338:22:1", "response": "no", "seconds": 1.3, "prompt_tokens": 1028, "completion_tokens": 1}
+{"key": "342:26:1", "response": "no", "seconds": 3.59, "prompt_tokens": 1002, "completion_tokens": 1}
+{"key": "343:4:1", "response": "no", "seconds": 1.55, "prompt_tokens": 1032, "completion_tokens": 1}
+{"key": "350:22:1", "response": "no", "seconds": 1.94, "prompt_tokens": 1065, "completion_tokens": 1}
+{"key": "350:67:1", "response": "yes", "seconds": 1.53, "prompt_tokens": 1060, "completion_tokens": 1}
+{"key": "350:67:2", "response": "```json\n{\"wikipedia_page\":\"Favole di Esopo\", \"wikidata_id\":\"Q865902\"}\n```", "seconds": 1.64, "prompt_tokens": 1146, "completion_tokens": 25}
+{"key": "351:21:1", "response": "no", "seconds": 1.32, "prompt_tokens": 1096, "completion_tokens": 1}
+{"key": "351:83:1", "response": "no", "seconds": 1.78, "prompt_tokens": 1135, "completion_tokens": 1}
+{"key": "356:4:1", "response": "no", "seconds": 1.18, "prompt_tokens": 1034, "completion_tokens": 1}
+{"key": "359:34:1", "response": "yes", "seconds": 1.43, "prompt_tokens": 949, "completion_tokens": 1}
+{"key": "359:34:2", "response": "```json\n{\"wikipedia_page\":\"breve apostolico\",\"wikidata_id\":\"Q2268531\"}\n```", "seconds": 1.44, "prompt_tokens": 1035, "completion_tokens": 24}
+{"key": "367:4:1", "response": "no", "seconds": 1.37, "prompt_tokens": 1007, "completion_tokens": 1}
+{"key": "368:4:1", "response": "no", "seconds": 1.45, "prompt_tokens": 1015, "completion_tokens": 1}
+{"key": "369:24:1", "response": "yes", "seconds": 1.51, "prompt_tokens": 1167, "completion_tokens": 1}
+{"key": "369:24:2", "response": "```json\n{\"wikipedia_page\":\"Dialoghi\", \"wikidata_id\":\"Q42188867\"}\n```", "seconds": 1.72, "prompt_tokens": 1253, "completion_tokens": 22}
+{"key": "372:4:1", "response": "no", "seconds": 0.78, "prompt_tokens": 970, "completion_tokens": 1}
+{"key": "379:10:1", "response": "no", "seconds": 1.94, "prompt_tokens": 1145, "completion_tokens": 1}
+{"key": "379:29:1", "response": "no", "seconds": 1.26, "prompt_tokens": 999, "completion_tokens": 1}
+{"key": "382:14:1", "response": "no", "seconds": 1.63, "prompt_tokens": 1009, "completion_tokens": 1}
+{"key": "383:24:1", "response": "no", "seconds": 0.6, "prompt_tokens": 998, "completion_tokens": 1}
+{"key": "394:4:1", "response": "no", "seconds": 1.37, "prompt_tokens": 1122, "completion_tokens": 1}
+{"key": "401:15:1", "response": "no", "seconds": 0.68, "prompt_tokens": 1120, "completion_tokens": 1}
+{"key": "406:34:1", "response": "no", "seconds": 1.34, "prompt_tokens": 1027, "completion_tokens": 1}
+{"key": "413:23:1", "response": "no", "seconds": 1.58, "prompt_tokens": 1039, "completion_tokens": 1}
+{"key": "417:25:1", "response": "no", "seconds": 1.66, "prompt_tokens": 1101, "completion_tokens": 1}
+{"key": "426:4:1", "response": "no", "seconds": 0.95, "prompt_tokens": 1166, "completion_tokens": 1}
+{"key": "430:12:1", "response": "no", "seconds": 2.28, "prompt_tokens": 1082, "completion_tokens": 1}
+{"key": "431:14:1", "response": "no", "seconds": 1.28, "prompt_tokens": 980, "completion_tokens": 1}
+{"key": "432:4:1", "response": "no", "seconds": 1.53, "prompt_tokens": 1067, "completion_tokens": 1}
+{"key": "434:4:1", "response": "yes", "seconds": 1.72, "prompt_tokens": 1017, "completion_tokens": 1}
+{"key": "434:4:2", "response": "```json\n{\"wikipedia_page\":\"Vangelo\", \"wikidata_id\":\"Q34274\"}\n```", "seconds": 1.54, "prompt_tokens": 1103, "completion_tokens": 21}
+{"key": "434:24:1", "response": "no", "seconds": 1.41, "prompt_tokens": 1047, "completion_tokens": 1}
+{"key": "442:30:1", "response": "no", "seconds": 0.77, "prompt_tokens": 1116, "completion_tokens": 1}
+{"key": "446:32:1", "response": "no", "seconds": 1.3, "prompt_tokens": 991, "completion_tokens": 1}
+{"key": "448:26:1", "response": "no", "seconds": 1.44, "prompt_tokens": 998, "completion_tokens": 1}
+{"key": "451:4:1", "response": "no", "seconds": 1.35, "prompt_tokens": 1025, "completion_tokens": 1}
+{"key": "456:4:1", "response": "no", "seconds": 0.8, "prompt_tokens": 1078, "completion_tokens": 1}
+{"key": "457:4:1", "response": "no", "seconds": 1.32, "prompt_tokens": 1030, "completion_tokens": 1}
+{"key": "459:4:1", "response": "yes", "seconds": 1.68, "prompt_tokens": 984, "completion_tokens": 1}
+{"key": "459:4:2", "response": "```json\n{\"wikipedia_page\":\"Breviario romano\", \"wikidata_id\":\"Q19894488\"}\n```", "seconds": 1.55, "prompt_tokens": 1070, "completion_tokens": 25}
+{"key": "468:4:1", "response": "no", "seconds": 1.32, "prompt_tokens": 1063, "completion_tokens": 1}
+{"key": "469:4:1", "response": "no", "seconds": 1.41, "prompt_tokens": 1043, "completion_tokens": 1}
+{"key": "470:20:1", "response": "no", "seconds": 1.37, "prompt_tokens": 997, "completion_tokens": 1}
+{"key": "471:4:1", "response": "yes", "seconds": 1.67, "prompt_tokens": 994, "completion_tokens": 1}
+{"key": "471:4:2", "response": "```json\n{\"wikipedia_page\":\"Caeremoniale Episcoporum\",\"wikidata_id\":\"Q911124\"}\n```", "seconds": 2.05, "prompt_tokens": 1080, "completion_tokens": 26}
+{"key": "481:4:1", "response": "no", "seconds": 1.43, "prompt_tokens": 1097, "completion_tokens": 1}
+{"key": "494:24:1", "response": "yes", "seconds": 1.4, "prompt_tokens": 1220, "completion_tokens": 1}
+{"key": "494:24:2", "response": "```json\n{\"wikipedia_page\":\"Eneide\",\"wikidata_id\":\"Q60220\"}\n```", "seconds": 1.52, "prompt_tokens": 1306, "completion_tokens": 21}
+{"key": "497:24:1", "response": "no", "seconds": 2.55, "prompt_tokens": 1147, "completion_tokens": 1}
+{"key": "503:14:1", "response": "yes", "seconds": 1.66, "prompt_tokens": 1125, "completion_tokens": 1}
+{"key": "503:14:2", "response": "```json\n{\"wikipedia_page\":\"Epistulae ad familiares\", \"wikidata_id\":\"Q428132\"}\n```", "seconds": 1.7, "prompt_tokens": 1211, "completion_tokens": 25}
+{"key": "504:15:1", "response": "yes", "seconds": 1.37, "prompt_tokens": 1171, "completion_tokens": 1}
+{"key": "504:15:2", "response": "```json\n{\"wikipedia_page\":\"De finibus bonorum et malorum\",\"wikidata_id\":\"Q1180629\"}\n```", "seconds": 1.56, "prompt_tokens": 1257, "completion_tokens": 27}
+{"key": "504:27:1", "response": "yes", "seconds": 1.54, "prompt_tokens": 1163, "completion_tokens": 1}
+{"key": "504:27:2", "response": "```json\n{\"wikipedia_page\":\"Laelius de amicitia\",\"wikidata_id\":\"Q675210\"}\n```", "seconds": 2.2, "prompt_tokens": 1249, "completion_tokens": 25}
+{"key": "504:40:1", "response": "yes", "seconds": 1.28, "prompt_tokens": 1101, "completion_tokens": 1}
+{"key": "504:40:2", "response": "```json\n{\"wikipedia_page\":\"Cato Maior de senectute\",\"wikidata_id\":\"Q1051232\"}\n```", "seconds": 1.9, "prompt_tokens": 1187, "completion_tokens": 27}
+{"key": "509:14:1", "response": "yes", "seconds": 1.34, "prompt_tokens": 1188, "completion_tokens": 1}
+{"key": "509:14:2", "response": "```json\n{\"wikipedia_page\":\"Tusculanae disputationes\",\"wikidata_id\":\"Q1233156\"}\n```", "seconds": 1.56, "prompt_tokens": 1274, "completion_tokens": 27}
+{"key": "509:49:1", "response": "no", "seconds": 1.35, "prompt_tokens": 1159, "completion_tokens": 1}
+{"key": "510:14:1", "response": "yes", "seconds": 1.22, "prompt_tokens": 1129, "completion_tokens": 1}
+{"key": "510:14:2", "response": "```json\n{\"wikipedia_page\":\"Tusculanae disputationes\",\"wikidata_id\":\"Q1233156\"}\n```", "seconds": 1.6, "prompt_tokens": 1215, "completion_tokens": 27}
+{"key": "516:14:1", "response": "yes", "seconds": 1.38, "prompt_tokens": 1196, "completion_tokens": 1}
+{"key": "516:14:2", "response": "```json\n{\"wikipedia_page\":\"Cato Maior de senectute\",\"wikidata_id\":\"Q1051232\"}\n```", "seconds": 1.49, "prompt_tokens": 1282, "completion_tokens": 27}
+{"key": "519:14:1", "response": "yes", "seconds": 1.27, "prompt_tokens": 1093, "completion_tokens": 1}
+{"key": "519:14:2", "response": "```json\n{\"wikipedia_page\":\"De inventione\",\"wikidata_id\":\"Q324590\"}\n```", "seconds": 1.65, "prompt_tokens": 1179, "completion_tokens": 21}
+{"key": "1036:11:1", "response": "yes", "seconds": 1.04, "prompt_tokens": 1222, "completion_tokens": 1}
+{"key": "1036:11:2", "response": "```json\n{\"wikipedia_page\":\"Divina Commedia\", \"wikidata_id\":\"Q40185\"}\n```", "seconds": 0.8, "prompt_tokens": 1308, "completion_tokens": 23}
+{"key": "1061:15:1", "response": "yes", "seconds": 1.26, "prompt_tokens": 1145, "completion_tokens": 1}
+{"key": "1061:15:2", "response": "```json\n{\"wikipedia_page\":\"Decameron\",\"wikidata_id\":\"Q16438\"}\n```", "seconds": 1.22, "prompt_tokens": 1231, "completion_tokens": 21}
+{"key": "1071:16:1", "response": "no", "seconds": 1.34, "prompt_tokens": 1196, "completion_tokens": 1}
+{"key": "1174:20:1", "response": "no", "seconds": 1.63, "prompt_tokens": 1000, "completion_tokens": 1}
+{"key": "1183:31:1", "response": "no", "seconds": 0.98, "prompt_tokens": 1077, "completion_tokens": 1}
+{"key": "1231:22:1", "response": "no", "seconds": 0.95, "prompt_tokens": 917, "completion_tokens": 1}
+{"key": "1232:15:1", "response": "no", "seconds": 1.67, "prompt_tokens": 1320, "completion_tokens": 1}
+{"key": "1240:59:1", "response": "no", "seconds": 1.4, "prompt_tokens": 1117, "completion_tokens": 1}
+{"key": "1251:5:1", "response": "no", "seconds": 0.75, "prompt_tokens": 1023, "completion_tokens": 1}
+{"key": "1270:5:1", "response": "no", "seconds": 2.2, "prompt_tokens": 1124, "completion_tokens": 1}
+{"key": "1270:57:1", "response": "yes", "seconds": 1.39, "prompt_tokens": 1136, "completion_tokens": 1}
+{"key": "1270:57:2", "response": "```json\n{\"wikipedia_page\":\"Eneide\",\"wikidata_id\":\"Q60220\"}\n```", "seconds": 1.59, "prompt_tokens": 1222, "completion_tokens": 21}
+{"key": "1296:5:1", "response": "no", "seconds": 0.74, "prompt_tokens": 1117, "completion_tokens": 1}
+{"key": "1298:46:1", "response": "no", "seconds": 1.52, "prompt_tokens": 1185, "completion_tokens": 1}
+{"key": "1349:5:1", "response": "yes", "seconds": 0.88, "prompt_tokens": 1063, "completion_tokens": 1}
+{"key": "1349:5:2", "response": "```json\n{\"wikipedia_page\":\"Apocalisse di Giovanni\",\"wikidata_id\":\"Q42040\"}\n```", "seconds": 1.75, "prompt_tokens": 1149, "completion_tokens": 23}
+{"key": "1349:50:1", "response": "no", "seconds": 2.1, "prompt_tokens": 1115, "completion_tokens": 1}
+{"key": "1350:5:1", "response": "no", "seconds": 2.24, "prompt_tokens": 1197, "completion_tokens": 1}
+{"key": "1360:17:1", "response": "no", "seconds": 2.25, "prompt_tokens": 1090, "completion_tokens": 1}
+{"key": "1421:17:1", "response": "yes", "seconds": 1.32, "prompt_tokens": 1078, "completion_tokens": 1}
+{"key": "1421:17:2", "response": "```json\n{\"wikipedia_page\":\"Dialoghi\",\"wikidata_id\":\"Q42188867\"}\n```", "seconds": 1.64, "prompt_tokens": 1164, "completion_tokens": 21}
+{"key": "1439:14:1", "response": "no", "seconds": 1.08, "prompt_tokens": 1181, "completion_tokens": 1}
+{"key": "1444:17:1", "response": "no", "seconds": 2.03, "prompt_tokens": 1096, "completion_tokens": 1}
+{"key": "1512:5:1", "response": "no", "seconds": 1.58, "prompt_tokens": 1058, "completion_tokens": 1}
+{"key": "1554:18:1", "response": "no", "seconds": 1.32, "prompt_tokens": 1136, "completion_tokens": 1}
+{"key": "1592:20:1", "response": "no", "seconds": 1.4, "prompt_tokens": 1061, "completion_tokens": 1}
+{"key": "1592:5:1", "response": "yes", "seconds": 1.6, "prompt_tokens": 1181, "completion_tokens": 1}
+{"key": "1592:5:2", "response": "```json\n{\"wikipedia_page\":\"astrologia\",\"wikidata_id\":\"Q34362\"}\n```", "seconds": 1.58, "prompt_tokens": 1267, "completion_tokens": 21}
+{"key": "1618:5:1", "response": "yes", "seconds": 1.28, "prompt_tokens": 1111, "completion_tokens": 1}
+{"key": "1618:5:2", "response": "```json\n{\"wikipedia_page\":\"Severino Boezio\",\"wikidata_id\":\"Q102851\"}\n```", "seconds": 2.19, "prompt_tokens": 1197, "completion_tokens": 23}
+{"key": "1630:18:1", "response": "no", "seconds": 1.25, "prompt_tokens": 1093, "completion_tokens": 1}
+{"key": "1675:5:1", "response": "no", "seconds": 1.66, "prompt_tokens": 1151, "completion_tokens": 1}
+{"key": "1507:23:1", "response": "no", "seconds": 1.31, "prompt_tokens": 1036, "completion_tokens": 1}
